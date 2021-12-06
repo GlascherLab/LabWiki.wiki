@@ -70,7 +70,7 @@ The A/D boxes will be called Left and Right to simplify addressing them. The Lef
 
 The photodiodes are used to pass the exact time instance at which the screen displayed a particular stimulus on the participant's screen. This can significantly vary (from the instance it was sent by stimulus computer) depending upon the hardware and connectors used, and the number of pixels that need to change from the previous stimulus. A typical attachment of the photodiode can be seen in the image below. Every time the stimulus changes on the screen, the screen should also flip the pixels underneath the photodiode once to generate the trigger.
 
-![Photodiode on screen](/supporting_material/images/photodiode_on_screen.jpg "Photodiode on screen")
+![Photodiode on screen](https://github.com/GlascherLab/LabWiki/blob/main/supporting_material/images/photodiode_on_screen.jpg "Photodiode on screen")
 
 Also, cover this setup of the photodiode on screen with black tape and black cardboard so that the participant is not distracted by the flipping screen at that location.
 
@@ -88,7 +88,7 @@ While scripting your experiment with the help of psych-toolbox in MATLAB, use tr
 
 The stimtracker takes the input from the two photodiodes and outputs it through a parallel port (25 pins). The top parallel port must be used for the output at the back of the stimtracker. In the following diagram, this is marked with a red ellipse. The photodiodes from the Left and the Right screens should be connected in the Photocells (from the diagram) 1 and 2 respectively. To gain more knowledge on the pin configuration click [Here](https://cedrus.com/support/stimtracker_1g/tn1460_st100_pins.htm).
 
-![Stimtracker output diagram](/supporting_material/stimtracker_output.jpg "Stimtracker output diagram")
+![Stimtracker output diagram](https://github.com/GlascherLab/LabWiki/blob/main/supporting_material/images/stimtracker_output.jpg "Stimtracker output diagram")
 
 ### Step 3.) Connections
 The USB connection from the simulation computer ends in a 37 pins male parallel port. To this, we connect the 37 pin female to the breakout board port. Similarly, the parallel port from the stimtracker is a 25 pin male parallel port and we connect the 25 pin female to breakout board port to it.
@@ -97,15 +97,15 @@ To understand the 37 pins from the stimulus computer please look at the diagram 
 
 Connect the pins according to the diagram with the help of the breadboard wires and a screwdriver. The ground pins first, i.e., pin 37 (from blue) and pin 25 (from red) to pin 37 (in yellow connected to the USB 2.0 receiver through a breadboard to 37 male port). Next, connect the pins 1 to 8 (from blue) to pins 1 to 8 (in yellow). Also, connect pins 2 and 3 (from red) to pins 9 and 10 (in yellow). The connections are complete. It is important to conceal (protect) these connections for security and to avoid any electromagnetic interference.
 
-![Trigger pins image](/supporting_material/images/Pins.png "Trigger pins image")
+![Trigger pins image](https://github.com/GlascherLab/LabWiki/blob/main/supporting_material/images/Pins.png "Trigger pins image")
 
 Once the connections are made the final pin configuration will look like the diagram below.
 
-![Trigger pins final](/supporting_material/images/Photosensors.png "Trigger pins final")
+![Trigger pins final](https://github.com/GlascherLab/LabWiki/blob/main/supporting_material/images/Photosensors.png "Trigger pins final")
 
 The image below shows the final setup. The text in black mentions where the connections are from. The text in red mentions the port names and their respective custom connections
 
-![Custom triggers connection](/supporting_material/images/trigger_custom.jpg "Custom triggers connection")
+![Custom triggers connection](https://github.com/GlascherLab/LabWiki/blob/main/supporting_material/images/trigger_custom.jpg "Custom triggers connection")
 
 ### Triggers received by the Actiview software
 
@@ -123,7 +123,7 @@ Measure the head circumference of the participant in centimeters. When measuring
 
 Measure the distance between the Nasian and the Inion point on the head and try to keep the middle of the cap (also marked with a black dot) at the halfway point. It is crucial to keep the cap centered left to right. For this measure the distance between the two ears (the exact point is irrelevant since we want the center of the head. Just choose the same point on both sides) and keep the middle of the cap on the halfway point. Here is a reference image.
 
-![Nasion Inion reference image](/supporting_material/images/nasion_inion.jpg "Nasion Inion reference image")
+![Nasion Inion reference image](https://github.com/GlascherLab/LabWiki/blob/main/supporting_material/images/nasion_inion.jpg "Nasion Inion reference image")
 
 ## Measure the 3D locations
 To get the relative positions of the electrodes on the scalp we can use software to measure the 3D model of the head. This will generate an .obj, .mtl  and a .jpg file. Make sure their names are exactly the same and if not, please rename them to match exactly.
@@ -146,11 +146,11 @@ These are useful in EEG pre-processing to get rid of eye blink and eye movement 
 
 Please have a look at the image below. The external electrodes and the stickers are prepared beforehand. The alcohol (in the white bottle) is used to clean the skin surface at the placement location. A small amount of gel is applied to the electrode before attaching it to the skin with the help of the sticker.
 
-![External electrodes preparation](/supporting_material/images/electrodes_external_prep.jpg "External electrodes preparation")
+![External electrodes preparation](https://github.com/GlascherLab/LabWiki/blob/main/supporting_material/images/electrodes_external_prep.jpg "External electrodes preparation")
 
 The location of the attachments can be seen in the diagram below. Care should be taken that the electrodes attached should not hinder the normal vision and movement of the eye. Fix the external electrodes (EX1 to EX4) around the eyes as shown. 
 
-![External electrodes diagram](/supporting_material/images/electrodes_external.jpg "External electrodes diagram")
+![External electrodes diagram](https://github.com/GlascherLab/LabWiki/blob/main/supporting_material/images/electrodes_external.jpg "External electrodes diagram")
 
 ### Attach the reference electrodes
 
@@ -161,5 +161,5 @@ Attach the CML and DRL reference/ground electrodes on the top of the cap. These 
 
 The diagram below shows the final setup diagram.
 
-![Final setup diagram](/supporting_material/images/final_setup_diagram.jpg "Final setup diagram")
+![Final setup diagram](https://github.com/GlascherLab/LabWiki/blob/main/supporting_material/images/final_setup_diagram.jpg "Final setup diagram")
 
