@@ -33,8 +33,6 @@ Check that you have the following equipment for a minimum EEG hyperscanning setu
 
 + Stimulus Computer(s)
   + For running the experiment.
-  + If you are using the display-mounted Eye-trackers (Red-m from SMI), you need to run the stimulus presentation from the two eye-tracking laptops (Lenovo Thinkpads), because each eye-tracker needs to connect to his own computer running the eye-tracking software (Tatia, can you describe this in the ET section of the main WIKI?). In that case, one Psychtoolbox (PTB) script should act as the master script that triggers the other PTB script on the other eye-tracking laptop. This setup works with well with sequential decision-making tasks, where simultaneous stimulus presentations are not necessary.
-  + If your task requires simultaneous stimulus presentations to both participants (e.g. Tessa's IFBT or Saurabh's Tiger Task), a PTB presentation  on a single stimulus computer can be very effective. The presentation for both participant has be shown on the same screen and the video signal reaches both screens with a video splitter. Half the screen that the participants' are looking at is covered with back cardboard (to hide the stimuli that the other participant is looking at). Even though the stimulus display is almost synchronous between the screens, it is still necessary to record exact presentation timing with the photodiodes on the screen and the StimTracker 8see below)
 + Host Computer (eeg recording computer)
   + For receiving the EEG signals and running the Actiview software.
 + 2 A/D boxes (amplifiers)
@@ -85,6 +83,10 @@ We have a custom setup of the triggers for the hyperscanning measurements. The t
 If using the microsoft windows operating system computer version 7 or greater we need to install drivers to detect the USB out ports as the standard COM Ports. The drivers can be found at this [LINK](https://www.driverscloud.com/en/services/GetInformationDriver/71116-58653/ftdi-chip-cdm21228-setupzip). There is also a setup file of the driver in the folder 'supporting_material'.
 
 While scripting your experiment with the help of psych-toolbox in MATLAB, use triggers for every event and every action. Better have more triggers than you think necessary to be on the safe side. The trigger numbers can be set from 1 to 255 (8 bits = 1 byte). An example is also included named 'sk_send_trigger_example.m' file in the 'supporting_material' folder.
+
+If you are using the display-mounted Eye-trackers (Red-m from SMI), you need to run the stimulus presentation from the two eye-tracking laptops (Lenovo Thinkpads), because each eye-tracker needs to connect to his own computer running the eye-tracking software (Tatia, can you describe this in the ET section of the main WIKI?). In that case, one Psychtoolbox (PTB) script should act as the master script that triggers the other PTB script on the other eye-tracking laptop. This setup works with well with sequential decision-making tasks, where simultaneous stimulus presentations are not necessary.
+
+If your task requires simultaneous stimulus presentations to both participants (e.g. Tessa's IFBT or Saurabh's Tiger Task), a PTB presentation  on a single stimulus computer can be very effective. The presentation for both participant has be shown on the same screen and the video signal reaches both screens with a video splitter. Half the screen that the participants' are looking at is covered with back cardboard (to hide the stimuli that the other participant is looking at). Even though the stimulus display is almost synchronous between the screens, it is still necessary to record exact presentation timing with the photodiodes on the screen and the StimTracker 8see below)
 
 ### Step 2.) The setup of the stimtracker
 
