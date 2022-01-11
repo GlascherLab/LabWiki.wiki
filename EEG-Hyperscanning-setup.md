@@ -136,7 +136,7 @@ Please use the MATLAB script 'sk_start_marking.m' to mark the electrode position
 @Tatia !
 
 ### Procedure to mark the electrodes
-Start the script.
+To mark electrode positions for each participant individually MATLAB script 'sk_start_marking.m' needs to be executed. 
 
 ## Set up the gel and electrodes on the cap 
 
