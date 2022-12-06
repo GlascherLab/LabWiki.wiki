@@ -9,14 +9,6 @@
 ### Starting a EEG recording
 
 
-## SMI Red-m (Eye-trackers)
-
-### System parts
-
-### Connecting the different parts
-
-### Starting an Eye-tracking recording
-
 ## MagStim (TMS)
 
 ### System parts
