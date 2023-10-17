@@ -6,7 +6,7 @@ where FROM specifies the projects folder (e.g. glaescher@dendrite:/projects/glae
 
 ## Specific procedure
 1. Take you backup disk to the east printer room and plug it into the USB hub connected to the `currin` workstation
-2. Log into the `currin` workstation using your Linux/Kerberos password and check the mount point of you backup disk. Note: plugging in the hard disk trigger a event that results in a notification on the screen. This might already list the mount point, so you may not have to log in  at all
+2. Log into the `currin` workstation using your Linux/Kerberos password and check the mount point of your backup disk. Note: plugging in the hard disk trigger a hotplug event that results in a notification on the screen. This might already list the mount point, so you may not have to log in at all
 3. Return to your desk and start/resume a VNC session and `ssh` to the backup workstation or start a SCREEN session on the backup workstation. Both will insure that you can start your backup, close the window and the backup will run in the background
 4. Start your backup with the following command `rsync -aA user@host:/projects/crunchie/<user>/folder /media/usbX`. Example: Backup the entire folder /projects/crunchie/glaescher to an external hard disk:
 ``` 
