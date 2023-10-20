@@ -54,7 +54,7 @@ The `code` folder contains general scripts at the top level and subfolders for s
 code                    general purpose scripts
 ├── R                   e.g. all scripts in R
 ├── first_level         scripts for 1st level analyses (e.g. SPM batches)
-├── preproc             scripts for preprocessing neuroimaging data (different pipelines in different folders)
+├── preproc             scripts for preprocessing (different pipelines in different folders)
 └── second_level        scripts for 2nd level analyses
 ``` 
 The doc folder is for all kinds of documentation about the project. Useful subfolders are:
