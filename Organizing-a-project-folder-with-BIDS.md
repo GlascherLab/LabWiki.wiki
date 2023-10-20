@@ -1,0 +1,1 @@
+Your project folder should adhere to the [Brain Imaging Data Structure (BIDS)](https://bids.neuroimaging.io/) format. This is a standardized way to organize files and folder names and create specific meta data in a machine readable format (mostly JSON files).
