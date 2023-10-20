@@ -13,20 +13,20 @@ Please use the side car on the right to access the different sections directly.
 5. [Using computational notebooks]()
 6. [Backup of a project](https://github.com/GlascherLab/LabWiki/wiki/Backup-of-project-folders)
 
-Brief overview of equipment and experimental procedures
+## EEG
+1. Hyperscanning Setup
+2. EEG Preprocessing
+3. ERPs
+4. Time-Frequency analyses
+5. model-based EEG analyses
+6. Hyperscanning analyses
 
-* EEG Recordings
-  * Hyperscanning Setup
-  * EEG Preprocessing
-  * ERPs
-  * Time-Frequency analyses
-  * model-based EEG analyses
-  * Hyperscanning analyses
-* Running online experiments
-  * Coding interactive experiments using oTree
-  * Using Prolific for recruitment/payment of online participants
-  * Hosting the experiment on Heroku and creating a database for the experimental data
-* Eye-Tracking
-  * Setting up the Pupil Lab eye-trackers
-  * screen-based tracking
-  * social interactive eye-tracking
+## Running online experiments
+1. Coding interactive experiments using oTree / HTML / Javascript
+2. Using Prolific for recruitment/payment of online participants
+3. Hosting the experiment on Heroku and creating a database for the experimental data
+
+## Eye-Tracking
+1. Setting up the Pupil Lab eye-trackers
+2. screen-based tracking
+3. social interactive eye-tracking
