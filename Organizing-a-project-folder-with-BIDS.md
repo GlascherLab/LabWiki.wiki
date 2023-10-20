@@ -87,8 +87,13 @@ These metadata contain important information that are also useful when writing u
 
 Here is a list of some of the required BIDS metadata files. Most of these are located in the top-level projects bolder (aka $BIDSROOT)
 
-* **`dataset_description.json`**: a specific JSON file with general information about the project (e.g. title, authors, acknowledgments, grant number etc.)
-* **`participants.tsv`**: a table with subject-specific information (e.g. demographic information, experimental condition, subject ID of partner in social interaction experiments)
-* **`participants.json`**: an accompanying side-car with a longer description of the variables (columns) in `participants.tsv`
-* **`events.tsv`**: a table with experimental events (e.g. trials in rows) and variables (e.g. CUE, CHOICE, OUTCOME) in colums. The table contains onsets for fMRI/EEG and accomapnies **every** data file in the func/eeg subfoler in the subject folder (e.g. `sub-01/func/sub-01_task-sft_run-01_events.tsv`)
-* **`events.json`**: a JSON side-car files with longer description of the events in an `sub-XX..._events.tsv` file. 
+* **`$BIDSROOT/dataset_description.json`**: a specific JSON file with general information about the project (e.g. title, authors, acknowledgments, grant number etc.)
+* **`$BIDSROOT/participants.tsv`**: a table with subject-specific information (e.g. demographic information, experimental condition, subject ID of partner in social interaction experiments)
+* **`$BIDSROOT/participants.json`**: an accompanying side-car with a longer description of the variables (columns) in `participants.tsv`
+* **`_events.tsv`**: a table with experimental events (e.g. trials in rows) and variables (e.g. CUE, CHOICE, OUTCOME) in columns. The table contains onsets for fMRI/EEG and accomapnies **every** data file in the func/eeg subfoler in the subject folder (e.g. `sub-01/func/sub-01_task-sft_run-01_events.tsv`)
+* **`$BIDSROOT/events.json`**: a JSON side-car files with longer description of the events in an `sub-XX..._events.tsv` file. 
+* **`_beh.tsv`**: table with behavioral data for each run in the experiment with trials as rows and variables as columns (e.g. stimulsu configuration, choices, outcomes, RTs etc.). These files reside in subject-specific folders `sub-XX/beh`. For convenience, I usually also keep a binary `.mat` (or in some other analysis software, e.g. `.Rdata`) in the same folder. But the `.tsv` should be master reference file, which is created from the original logfiles of the presentation softward (e.g. PTB)
+* **`beh.json`**: a side-car JSON file with long description (and possible values) of the variables in the `_beh.tsv` files.
+* **`{anat,epi,fmap,eeg}.json`** etc: JSON fiels with parameters for each imaging modality, very useful for the Methods section of the paper.
+
+**NOTE:** `events.json` and `beh.json` are really important for understanding the (behavioral) data in the experiment. Please make sure tha the description in these JSON files is accurate and informative!
