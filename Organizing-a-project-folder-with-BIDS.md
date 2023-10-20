@@ -97,3 +97,7 @@ Here is a list of some of the required BIDS metadata files. Most of these are lo
 * **`{anat,epi,fmap,eeg}.json`** etc: JSON fiels with parameters for each imaging modality, very useful for the Methods section of the paper.
 
 **NOTE:** `events.json` and `beh.json` are really important for understanding the (behavioral) data in the experiment. Please make sure tha the description in these JSON files is accurate and informative!
+
+More information and template JSON files can be found in the BIDS documentation.
+
+For an example of these files, please consult the files in the `matchpennies` project (fMRI) and `tiger` project (EEG hyperscanning). They are both on dendrite in `/projects/crunchie/glaescher`. The `matchpennies` BIDS project is almost complete (including the README.MD file), the `tiger` project is still in progress (especially the metadata files)
