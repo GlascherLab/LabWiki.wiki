@@ -13,7 +13,6 @@ The BIDS folder tree specifies certain folders and their contents. Here is one e
 ├── plots                              data plots and results figures
 ├── sourcedata                         the original datafiles (e.g. DICOM, BDF etc.)
 ├── sub-01                             raw (unprocessed) data files for each subject
-├── <sub-02 until sub-42> omitted
-├── sub-43
+├── <sub-02 until sub-43> omitted
 └── task                               all files for running the experiental task
 ```
