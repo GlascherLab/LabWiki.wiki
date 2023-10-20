@@ -8,7 +8,7 @@ Please use the side car on the right to access the different sections directly.
 
 ## Project organization
 
-1. [Creating a project folder]()
+1. [Creating a project folder](https://github.com/GlascherLab/LabWiki/wiki/Creating-a-project-folder)
 2. [Journaling a project with DataLad]()
 3. [Organizing folder and files with BIDS]()
 4. [Using computational notebooks for analysis strategies and implementaion]()
