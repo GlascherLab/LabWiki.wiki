@@ -29,7 +29,7 @@ sub-01
 If there are multiple data collection sessions (e.g. on separate days), then you can insert a `ses-01` etc. level under the subject-level.
 
 The `derivatives` contains all derived data and analyses (e.g. behavioral modeling, image preprocessing, statistical analyses etc.)
-´´´
+```
 derivatives/
 ├── analysis                           statistical analyses
 │   ├── first_level                    subject-specific analyses
