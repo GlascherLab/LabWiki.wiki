@@ -87,6 +87,4 @@ These metadata contain important information that are also useful when writing u
 
 Here is a list of some of the required BIDS metadata files. Most of these are located in the top-level projects bolder (aka $BIDSROOT)
 
-### `dataset_description.json`
-
-A specific JOSN file with general information about the project (e.g. title, authors, acknowledgments, grant number etc.)
+* *`dataset_description.json`:* a specific JSON file with general information about the project (e.g. title, authors, acknowledgments, grant number etc.)
