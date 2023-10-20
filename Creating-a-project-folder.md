@@ -33,4 +33,6 @@ find /path/to/your/top-level/project/folder -type f -exec chgrp <group name> {} 
 find /path/to/your/top-level/project/folder -type d -exec chmod g+wx {} \;
 find /path/to/your/top-level/project/folder -type f -exec chmod g+w {} \;
 ```
-where `<group name>` is the file group of your project. (`-type d` and `-type f`will selection directories and files respectively; `g+wx` will give write and execute permission, `g+w`will give only write permissions to the group. You need to "execute" a directory to enter it).
+where `<group name>` is the file group of your project. (`-type d` and `-type f` will selection directories and files respectively; `g+wx` will give write and execute permission, `g+w` will give only write permissions to the group. You need to "execute" a directory to enter it).
+
+Now you should be all set.
