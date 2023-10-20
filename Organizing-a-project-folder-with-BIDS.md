@@ -2,18 +2,18 @@ Your project folder should adhere to the [Brain Imaging Data Structure (BIDS)](h
 
 ## The BIDS folder tree
 
-The BIDS folder tree specifies certain folders and their contents. Here is one example from and fMRI study (matchpennies)
+The BIDS folder tree specifies certain folders and their contents. Here is one example for the top-level folders (and the description of their contents) from an fMRI study (matchpennies)
 
 ```
 .
-├── code
-├── containers
-├── derivatives
-├── doc
-├── plots
-├── sourcedata
-├── sub-01
+├── code                               project-specific script/programs etc.
+├── containers                         docker/singularity container files (e.g. fmriprep)
+├── derivatives                        preprocessed data, modeling results, statistical analysis
+├── doc                                general documentation for the project
+├── plots                              data plots and results figures
+├── sourcedata                         the original datafiles (e.g. DICOM, BDF etc.)
+├── sub-01                             raw (unprocessed) data files for each subject
 ├── <sub-02 until sub-42> omitted
 ├── sub-43
-└── task
+└── task                               all files for running the experiental task
 ```
