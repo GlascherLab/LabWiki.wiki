@@ -4,8 +4,6 @@ This Wiki provides detailed information about using experimental equipment, runn
 
 Please use the side car on the right to access the different sections directly.
 
-### TABLE OF CONTENTS
-
 ## Project organization
 
 1. [Creating a project folder](https://github.com/GlascherLab/LabWiki/wiki/Creating-a-project-folder)
