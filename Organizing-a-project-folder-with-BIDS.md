@@ -65,4 +65,4 @@ doc
 ├── papers                             useful papers
 └── summary                            results summaries and presentations
 ``` 
-
+Fro more information, please consult the BIDS documentation.
