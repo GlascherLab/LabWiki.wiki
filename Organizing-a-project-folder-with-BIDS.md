@@ -87,4 +87,8 @@ These metadata contain important information that are also useful when writing u
 
 Here is a list of some of the required BIDS metadata files. Most of these are located in the top-level projects bolder (aka $BIDSROOT)
 
-* *`dataset_description.json`:* a specific JSON file with general information about the project (e.g. title, authors, acknowledgments, grant number etc.)
+* **`dataset_description.json`**: a specific JSON file with general information about the project (e.g. title, authors, acknowledgments, grant number etc.)
+* **`participants.tsv`**: a table with subject-specific information (e.g. demographic information, experimental condition, subject ID of partner in social interaction experiments)
+* **`participants.json`**: an accompanying side-car with a longer description of the variables (columns) in `participants.tsv`
+* **`events.tsv`**: a table with experimental events (e.g. trials in rows) and variables (e.g. CUE, CHOICE, OUTCOME) in colums. The table contains onsets for fMRI/EEG and accomapnies **every** data file in the func/eeg subfoler in the subject folder (e.g. `sub-01/func/sub-01_task-sft_run-01_events.tsv`)
+* **`events.json`**: a JSON side-car files with longer description of the events in an `sub-XX..._events.tsv` file. 
