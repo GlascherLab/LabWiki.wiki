@@ -83,3 +83,10 @@ More information can be found in the BID specification
 
 There are two type of metadata files: JSON files (`.json`) with a special format for name-value combinations and tab-separated value files (`.tsv`), which are tables of data with subjects/trials/events as rows and variables as columns separate by a tab for better readability by humans. In addition, there is a unstructures README.MD file at the top level of the project folder (with Markdown formatting) explaining the project in general terms. This is the first entry into the dataset for a researcher unfamiliar with the project (e.g. when the data are published in and public repo)
 
+These metadata contain important information that are also useful when writing up the paper (e.g. information about imaging parmaeters), so even collecting this information and creating a corresponding JSON file can appear as a waste of time, it will beocme in very useful later on. So, please take care and enter the information in the metadata files early and as you go through your project. Then the time investment is limited and you (and possible others) get to benefit for this effort later on.
+
+Here is a list of some of the required BIDS metadata files. Most of these are located in the top-level projects bolder (aka $BIDSROOT)
+
+### `dataset_description.json`
+
+A specific JOSN file with general information about the project (e.g. title, authors, acknowledgments, grant number etc.)
