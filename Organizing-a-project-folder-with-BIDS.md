@@ -16,3 +16,36 @@ The BIDS folder tree specifies certain folders and their contents. Here is one e
 ├── <sub-02 until sub-43> omitted
 └── task                               all files for running the experiental task
 ```
+The subject-specific folders (e.g. `sub-01`) has a subfolder for each data modality:
+```
+sub-01
+├── anat                               anatomical image (structural T1)
+├── beh                                behavioral data
+├── eeg                                EEG data
+├── et                                 eye-tracking data (non-standard name)
+├── fmap                               field map (phase/magn images)
+└── func                               functional MRI data (EPI)
+``` 
+If there are multiple data collection sessions (e.g. on separate days), then you can insert a `ses-01` etc. level under the subject-level.
+
+The `derivatives` contains all derived data and analyses (e.g. behavioral modeling, image preprocessing, statistical analyses etc.)
+´´´
+derivatives/
+├── analysis                           statistical analyses
+│   ├── first_level                    subject-specific analyses
+│   │   ├── sub-01
+│   │   │   └── model_onset            name of analysis
+│   │   ├── sub-02 (omitted)
+│   └── second_level                   group-wise analyses
+│       └── model_onset                same name as in first_level
+├── modeling                           computational modeling
+│   ├── ActiveInference                modeling approach 1
+│   ├── kToM                           modeling approach 2
+│   └── stan
+└── preprocessed                       preprocessed neuroimaging data (parallel pipelines at this level)
+    ├── sub-01                         for each subject (this are the input to the statistical analyses
+    │   ├── anat                       preprocessed T1
+    │   ├── fmap                       preprocessed Fiedmap data (and derived images (e.g. VDM)
+    │   └── func                       preprocessed EPI
+    ├── sub-02 (omitted)
+```
