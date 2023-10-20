@@ -2,7 +2,16 @@ Welcome to the GlascherLab wiki!
 
 This Wiki provides detailed information about using experimental equipment, running experiments, organizing project folders and other useful stuff in the GlascherLab.
 
-Please use the side car on the right to access the different sections.
+Please use the side car on the right to access the different sections directly.
+
+### TABLE OF CONTENTS
+
+## Project organization
+
+1. [Creating a project folder]()
+2. [Journaling a project with DataLad]()
+3. [Organizing folder and files with BIDS]()
+4. [Using computational notebooks for analysis strategies and implementaion]()
 
 Brief overview of equipment and experimental procedures
 
