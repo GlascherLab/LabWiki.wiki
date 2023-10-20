@@ -65,4 +65,14 @@ doc
 ├── papers                             useful papers
 └── summary                            results summaries and presentations
 ``` 
-Fro more information, please consult the BIDS documentation.
+For more information, please consult the BIDS documentation.
+
+## The BIDS file name convention
+
+According to the BIDS specification each file and position in the BID tree should be identifable by its filename. This seems a bit over the top for me (because the location of the file details its provenance), but in some cases I have seen its value, especiall when rearranging parts of the BIDS tree. Although it makes scripting file names a bit awkward, please ato adhere to the BIDS file naming contention.
+
+The general template for a file name is:
+``` 
+sub-XXX_task-XXX_run-XXX_<name>-<value>_<modality>.<suffix>  (e.g. sub-01_task-sft_run-01_eeg.xdf)
+```
+The <name>-<value> component is spearated with underscores (_) from other components. Each filename starts with the subject (e.g `sub-01`) and should contain the task (e.g. `task-sft`) and the run number (e.g. `run-01`) and the final modality is separated with another underscore (e.g. `_eeg`).
