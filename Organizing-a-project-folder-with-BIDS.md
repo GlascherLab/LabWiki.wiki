@@ -51,19 +51,19 @@ derivatives/
 ```
 The `code` folder contains general scripts at the top level and subfolders for specific scripts for each part of the `derivatives`.
 ```
-code                                   general purpose scripts
-├── R                                  e.g. all scripts in R
-├── first_level                        scripts for 1st level analyses (e.g. SPM batches)
-├── preproc                            scripts for preprocessing neuroimaging data (different pipelines in different folders)
-└── second_level                       scripts for 2nd level analyses
+code                    general purpose scripts
+├── R                   e.g. all scripts in R
+├── first_level         scripts for 1st level analyses (e.g. SPM batches)
+├── preproc             scripts for preprocessing neuroimaging data (different pipelines in different folders)
+└── second_level        scripts for 2nd level analyses
 ``` 
 The doc folder is for all kinds of documentation about the project. Useful subfolders are:
 ``` 
 doc
-├── grant                              grant proposal for the project (no read permission to "other", e.g. chmod o-rwx
-├── ethics                             ethics proposal for the project (no read permission to "other", e.g. chmod o-rwx
-├── papers                             useful papers
-└── summary                            results summaries and presentations
+├── grant               grant proposal for the project (no read permission to "other", e.g. chmod o-rwx
+├── ethics              ethics proposal for the project (no read permission to "other", e.g. chmod o-rwx
+├── papers              useful papers
+└── summary             results summaries and presentations
 ``` 
 For more information, please consult the BIDS documentation.
 
