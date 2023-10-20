@@ -1,4 +1,4 @@
-Welcome to the GlascherLab wiki!
+### Welcome to the GlascherLab Wiki!
 
 This Wiki provides detailed information about using experimental equipment, running experiments, organizing project folders and other useful stuff in the GlascherLab.
 
