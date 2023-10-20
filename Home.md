@@ -10,8 +10,9 @@ Please use the side car on the right to access the different sections directly.
 
 1. [Creating a project folder](https://github.com/GlascherLab/LabWiki/wiki/Creating-a-project-folder)
 2. [Journaling a project with DataLad]()
-3. [Organizing folder and files with BIDS]()
-4. [Using computational notebooks for analysis strategies and implementaion]()
+3. [Organizing folder and files with BIDS](https://github.com/GlascherLab/LabWiki/wiki/Organizing-a-project-folder-with-BIDS)
+4. [Using computational notebooks for analysis strategies and implementation]()
+5. [Backup of a project]()
 
 Brief overview of equipment and experimental procedures
 
