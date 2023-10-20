@@ -76,3 +76,10 @@ The general template for a file name is:
 sub-XXX_task-XXX_run-XXX_<name>-<value>_<modality>.<suffix>  (e.g. sub-01_task-sft_run-01_eeg.xdf)
 ```
 The <name>-<value> component is spearated with underscores (_) from other components. Each filename starts with the subject (e.g `sub-01`) and should contain the task (e.g. `task-sft`) and the run number (e.g. `run-01`) and the final modality is separated with another underscore (e.g. `_eeg`).
+
+More information can be found in the BID specification
+
+## BIDS metadata
+
+There are two type of metadata files: JSON files (`.json`) with a special format for name-value combinations and tab-separated value files (`.tsv`), which are tables of data with subjects/trials/events as rows and variables as columns separate by a tab for better readability by humans. In addition, there is a unstructures README.MD file at the top level of the project folder (with Markdown formatting) explaining the project in general terms. This is the first entry into the dataset for a researcher unfamiliar with the project (e.g. when the data are published in and public repo)
+
