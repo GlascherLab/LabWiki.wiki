@@ -23,9 +23,11 @@ Now you can populate your project folder with data files, code, documentation et
 ```
 datalad status
 ´´´
+
 This will give a git-like status report and list unlogged files and folders.
 
 You can log all new edits to a dataset (e.g. new files, but also chagnes to existing ones) with
+
 ```
 datalad save -m "commit message"
 ```
