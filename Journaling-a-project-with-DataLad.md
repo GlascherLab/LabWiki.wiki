@@ -38,3 +38,11 @@ You should use `datalad save` *frequently*, whenever you have accomplished a sma
 ### CHANGELOG file for documenting larger tasks
 
 Even through the BIDS format does not explicitly call for a CHANGELOG file, I highly recommend starting one. This can be used keep a log of larger tasks that are implemented in the data set (e.g. a particular preprocessing pipeline, an specific analysis, a certain computational model etc.). The CHANGELOG files should be a plain text files, with entries that are dated and an unformatted text of the changes that have been implemented. Ideally, you would also list DataLad identifiers (to be retrieved with `datalad status`) that are associated with the changes implemented in a particular entry.
+
+More information, even about the more basic functionality of DataLad, can be found the handbook.
+
+## Creating sub-dataset
+
+Once you have become familiar with the basic operation of DataLad (but before you actually start working with data (preprocessing, statistics, modeling, etc.), you should think about, where you want/should take your project in the (more distant) future. Most journals nowadays require that the analysis code (and also often the data) have to be uploaded to a public repository. But this does not necessarily mean that **all** the data (including the raw data files) need to be included. In fact, it might be advisable to withhold the original data files, if there are other analyses and publications planned for the dataset. On the other hand, if you intend to publish the entire project as an open public dataset  (e.g. in Nature Scientific Data) and adhere to Open Science principles, you have to include all data files (including the raw ones). Nevertheless, there are still files that should be kept private and apart from an open dataset (e.g. grant proposals, ethics proposals, other confidential information).
+
+However, all these aspects turn out (and the decision is often make at a later stage of the project), it is advisable to prepare for these different scenarios. With DataLad you can [create sub-dataset](https://handbook.datalad.org/en/latest/intro/executive_summary.html#dataset-linkage) that are derived from a root dataset, but that are contained and can be copied, share, published by itself. 
