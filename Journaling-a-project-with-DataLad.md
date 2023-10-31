@@ -22,16 +22,13 @@ Please check out [Chapter 1](https://handbook.datalad.org/en/latest/basics/basic
 Now you can populate your project folder with data files, code, documentation etc. You can check the status of your dataset with
 ```
 datalad status
-´´´
-
+```
 This will give a git-like status report and list unlogged files and folders.
 
 You can log all new edits to a dataset (e.g. new files, but also chagnes to existing ones) with
-
 ```
 datalad save -m "commit message"
 ```
-
 The Handbook has [some recommendation|(https://handbook.datalad.org/en/latest/basics/101-102-populate.html) on how to write good commit messages and what do to, if you forget to include the commit message in your `datalad save` command.
 
 ## How often should I save changes to my dataset?
