@@ -15,3 +15,26 @@ datalad create -c text2git --description="Description and location of the projec
 ```
 The dot (`.`) refers to the current directory (to which you just cd'd and for which oyu have prepared the setgid-bit). Therefore, DataLad will create its files in the this folder. If you replace `.`with a name, then DataLad will create a folder by this name in the current directory and create its files there. 
 
+Please check out [Chapter 1](https://handbook.datalad.org/en/latest/basics/basics-datasets.html) of the DataLad handbook for more details.
+
+# Basic commands
+
+Now you can populate your project folder with data files, code, documentation etc. You can check the status of your dataset with
+```
+datalad status
+´´´
+This will give a git-like status report and list unlogged files and folders.
+
+You can log all new edits to a dataset (e.g. new files, but also chagnes to existing ones) with
+```
+datalad save -m "commit message"
+```
+The Handbook has [some recommendation|(https://handbook.datalad.org/en/latest/basics/101-102-populate.html) on how to write good commit messages and what do to, if you forget to include the commit message in your `datalad save` command.
+
+## How often should I save changes to my dataset?
+
+You should use `datalad save` *frequently*, whenever you have accomplished a small task. This will create a detailed record of all the things you have done with your data set.
+
+## Use a CHANGELOG file for documenting implmentation of analyses etc.
+
+Even through the BIDS format does not explicitly call for a CHANGELOG file, I highly recommend starting one. This can be used keep a log of larger tasks that are implemented in the data set (e.g. a particular preprocessing pipeline, an specific analysis, a certain computational model etc.). The CHANGELOG files should be a plain text files, with entries that are dated and an unformatted text of the changes that have been implemented. Ideally, you would also list DataLad identifiers (to be retrieved with `datalad status`) that are associated with the changes implemented in a particular entry.
