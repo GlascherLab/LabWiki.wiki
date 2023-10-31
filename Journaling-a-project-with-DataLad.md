@@ -35,6 +35,6 @@ The Handbook has [some recommendation|(https://handbook.datalad.org/en/latest/ba
 
 You should use `datalad save` *frequently*, whenever you have accomplished a small task. This will create a detailed record of all the things you have done with your data set.
 
-## Use a CHANGELOG file for documenting implmentation of analyses etc.
+## CHANGELOG file for documenting larger tasks
 
 Even through the BIDS format does not explicitly call for a CHANGELOG file, I highly recommend starting one. This can be used keep a log of larger tasks that are implemented in the data set (e.g. a particular preprocessing pipeline, an specific analysis, a certain computational model etc.). The CHANGELOG files should be a plain text files, with entries that are dated and an unformatted text of the changes that have been implemented. Ideally, you would also list DataLad identifiers (to be retrieved with `datalad status`) that are associated with the changes implemented in a particular entry.
