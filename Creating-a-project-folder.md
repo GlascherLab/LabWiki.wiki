@@ -36,3 +36,5 @@ find /path/to/your/top-level/project/folder -type f -exec chmod g+w {} \;
 where `<group name>` is the file group of your project. (`-type d` and `-type f` will selection directories and files respectively; `g+wx` will give write and execute permission, `g+w` will give only write permissions to the group. You need to "execute" a directory to enter it).
 
 Now you should be all set. More information on file permission under Linux can be found [here](https://www.liquidweb.com/kb/how-do-i-set-up-setuid-setgid-and-sticky-bits-on-linux/)
+
+In the next step, you can make you project folder a DataLad dataset to enable Git-style logging of your projects and other features (like branching etc.).
