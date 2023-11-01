@@ -1,0 +1,5 @@
+All projects in the Glascher Lab should be mirror to a (Euroean-based) cloud server as a backup and for collaboration purposes. The **G**erman **I**nfrastructure for **N**euroscience (GIN) is a dedicated cloud server for hosting neuroscience project. Currently there are no size limits on the projects and GIN repos can be created privately, so that only project members and collaborator can view the files. However, if the decision make the dataset (or parts of it) public, this can be done easily and an official DOI can be also obtained through GIN.
+
+Each project will get a repo using my account (glaescher) on GIN and upon creation you will get an invite to the repo.
+
+DataLad can be configure to work wiht GIN and push changes in the dataset to the GIN server. Details can be found in the online course [(episode on remote collaboration)](https://psychoinformatics-de.github.io/rdm-course/03-remote-collaboration/index.html) and in [Chapter 8](https://handbook.datalad.org/en/latest/basics/101-139-gin.html) of the DataLad handbook.
