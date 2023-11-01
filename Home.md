@@ -6,9 +6,9 @@ Please use the side car on the right to access the different sections directly.
 
 ## Project organization
 
-0. Project location and backup policy
+0. [Project location and backup policy](https://github.com/GlascherLab/LabWiki/wiki/Project-location-and-backup-policy)
 1. [Creating a project folder](https://github.com/GlascherLab/LabWiki/wiki/Creating-a-project-folder)
-2. [Journaling a project with DataLad]()
+2. [Journaling a project with DataLad](https://github.com/GlascherLab/LabWiki/wiki/Journaling-a-project-with-DataLad)
 3. [Organizing folder and files with BIDS](https://github.com/GlascherLab/LabWiki/wiki/Organizing-a-project-folder-with-BIDS)
 4. [Mirroring a project to GIN]()
 5. [Using computational notebooks]()
