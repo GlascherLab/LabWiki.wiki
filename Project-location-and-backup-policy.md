@@ -26,4 +26,39 @@ If all your neural and physiological data are in the same data file (edf/xdf) be
 
 # Project location
 
-The project folder is the main working folder, where data processing, computational modeling, and statistical analyses are run.
+The project folder is the main working folder, where data processing, computational modeling, and statistical analyses are run. The organization of this folder (with DataLad and BIDS) is described in the following sections of this Wiki page. However, the first question to decide is where the project folder should be located. There are 2-3 options:
+1. On your local laptop
+2. On the group server (in our case `dendrite:/projects/crunchie/<your username>/<your project name>``
+3. As a project mirror on [GIN](https://gin.g-node.org/) (German Infrastructure for Neuroscience) under the Lab's GIN account (glaescher)
+
+The last option is **mandatory**, because the online cloud storage on GIN should be the master version of your project folder. However, it is not necessary to start mirroring your project right from the start. This can also be done at a later stage.
+
+## Pros and Cons for each location
+
+### Project folder on a local laptop
+
+* firewall should be enabled, but you are responsible for it
+* laptop can be stolen (need for maintaining a good backup strategy)
+* mobile computing: you can run analyses anywhere
+* fast computations (sometimes): modern laptop CPUs (esp. the M1/2 chips form Apple) are often faster than the CPUs on the dendrite server
+* limited RAM: usually not more than 16 GB of RAM
+* backups have to be run by the project leader (no automatic backup)
+
+### Project folder on the dendrite server
+
+* data is stored in firewalled location
+* 1.5 TB of RAM available
+* 32 core CPU, not the fastest anymore, but good for parallelization of jobs
+* can be accessed via VNC, also from home using the pseudo-VPN solution for the lab (see ISN wiki)
+* backups have to be run by the project leader (no automatic backup)
+
+### Project location on GIN
+
+* good for sharing with remote collaborator who also work with the data
+* project needs to be mirrored locally (laptop,server) because there are no computing services on GIN (it's just a storage site)
+
+**IMPORTANT!**
+As mentioned before, the mirror on GIN should be the master version of your project, so you should mirror/backup to GIN on a regular basis. This can be setup and done automatically when working with the DataLad on your project regardless of where the project folder is physically located.
+
+## Backup policy
+
