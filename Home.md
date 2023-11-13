@@ -2,7 +2,7 @@
 
 This Wiki provides detailed information about using experimental equipment, running experiments, organizing project folders and other useful stuff in the GlascherLab.
 
-Please use the side car on the right to access the different sections directly.
+Please use the links below to access the different sections in a logical order or the side cars on the right for direct access to individual pages.
 
 ## Project organization
 
