@@ -62,7 +62,7 @@ As mentioned before, the mirror on GIN should be the master version of your proj
 
 ## Backup policy
 
-Only a few folders in the ISN network are backup automatically. These include the data in `/common/raw` and `$HOME` (you home directory, should not exceed 20 GB). The reason is that there are only a few hours every night available for backup and therefore we cannot include everything.
+Only a few folders in the ISN network are backup automatically. These include the data in `/common/raw` and `$HOME` (your home directory, should not exceed 20 GB). The reason is that there are only a few hours every night available for backup and therefore we cannot include everything.
 
 As a consequence, your project folder either on your local laptop or on the server have to backuped regularly by the project leader (i.e. YOU) both on GIN and on an external hard drive. [This page](https://github.com/GlascherLab/LabWiki/wiki/Backup-of-project-folders) describes how to use `rsync` as a backup tool on Linux/Mac to copy changes to your project folder to a hard drive.
 
