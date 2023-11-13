@@ -22,7 +22,8 @@ EEG data are not automatically transferred to ISN network. It is the responsibil
 
 Behavioral (e.g. log files, also from the scanner) and physiological data (eye-tracking, skin conductance, heart rate) should be copied to a folder names `/common/raw/behave/<your project name>` and `/common/raw/phys/<your project name>`respectively.
 
-If all your neural and physiological data are in the same data file (edf/xdf) because you have used [Lab Streaming Layer]() you should write a small README file (stored in the eeg folder) explaining what data sources are collected in the edf/xdf file.
+If all your neural and physiological data are in the same data file (edf/xdf) because you have used [Lab Streaming Layer](https://github.com/GlascherLab/LabWiki/wiki/Lab-Streaming-Layer) you should write a small README file (stored in the eeg folder) explaining what data sources are collected in the edf/xdf file.
 
 # Project location
 
+The project folder is the main working folder, where data processing, computational modeling, and statistical analyses are run.
