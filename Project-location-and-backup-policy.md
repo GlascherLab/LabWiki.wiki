@@ -55,10 +55,13 @@ The last option is **mandatory**, because the online cloud storage on GIN should
 ### Project location on GIN
 
 * good for sharing with remote collaborator who also work with the data
-* project needs to be mirrored locally (laptop,server) because there are no computing services on GIN (it's just a storage site)
+* project needs to be mirrored locally (laptop, server) because there are no computing services on GIN (it's just a storage site)
 
 **IMPORTANT!**
 As mentioned before, the mirror on GIN should be the master version of your project, so you should mirror/backup to GIN on a regular basis. This can be setup and done automatically when working with the DataLad on your project regardless of where the project folder is physically located.
 
 ## Backup policy
 
+Only a few folders in the ISN network are backup automatically. These include the data in `/common/raw` and `$HOME` (you home directory, should not exceed 20 GB). The reason is that there are only a few hours every night available for backup and therefore we cannot include everything.
+
+As a consequence, your project folder either on your local laptop or on the server have to backuped regularly by the project leader (i.e. YOU).
