@@ -12,7 +12,7 @@ where FROM specifies the projects folder (e.g. glaescher@dendrite:/projects/glae
 ``` 
 glaescher@dendrite: ssh currin
 glaescher@currin: rsync -aA glaescher@dendrite:/projects/crunchie/glaescher/ /media/usb0/
-On MacOS there is no 'A' option (access control list). Then you can just use the `-a`option (archive)
+
 ``` 
 
 5. Once the command is done, you can exit your ssh session and walk over to the east printer room. Log into the *currin* workstation, open an terminal and type `sync` to insure that all write operation on any hard disks are completed. Unplug your hard disk and log out again.
@@ -28,3 +28,4 @@ Restoring a backup involves the reverse procedure as creating it.
 ## Notes
 * For some reason (only know to Peter Kammer, so ask him if you want to know the details), it is advisable to `ssh` to the workstation first and then when using `rsync` pull the data from the FROM server toward you (on the TO workstation).
 * Choice of the filesystem on the backup disk is important. Most of them come with and NTFS filesystem preconfigured. Linux can read and write onto that filesystem, but MacOS can only read NTFS (but not write). If you need to write to the backup disk from MacOS you can format the backup disk as extFS, but this will not preserve the ownership and file permissions from Linux (all files will be root:root and rwx which can cause some trouble when restoring the backup. Alternatively, you can format the backup disk as APFS (Apple File System), but since Linux cannot read/write to APFS you would have to connect the backup disk to your Mac and then run `rsync` from your Mac. This might necessitate that the Mac has to stay connected to the ISN LAN for the entire duration of the backup. Thus, it makes sense to run the initial backup over the weekend and leave your Mac on your desk connected to the LAN.
+* On MacOS there is no 'A' option (access control list). Then you can just use the `-a`option (archive).
