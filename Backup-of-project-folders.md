@@ -12,8 +12,9 @@ where FROM specifies the projects folder (e.g. glaescher@dendrite:/projects/glae
 ``` 
 glaescher@dendrite: ssh currin
 glaescher@currin: rsync -aA glaescher@dendrite:/projects/crunchie/glaescher/ /media/usb0/
-``` 
 On MacOS there is no 'A' option (access control list). Then you can just use the `-a`option (archive)
+``` 
+
 5. Once the command is done, you can exit your ssh session and walk over to the east printer room. Log into the *currin* workstation, open an terminal and type `sync` to insure that all write operation on any hard disks are completed. Unplug your hard disk and log out again.
 
 ## Restoring a backup
