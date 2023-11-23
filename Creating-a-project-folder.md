@@ -24,13 +24,16 @@ chmod g+ws /path/to/your/top-level/project/folder
 ```
 This will give the group member write permissions in the project folder and any folders and files created in it.
 
+**Important**: the gid bit should only be set for directories, not files.
+
 ### "I already have a project folder without the setgid bit."
 
 It is possible to do the above mentioned step posthoc, when you already have the project folder with substantial work / analyses / results in it. You still use the `chmod` command from above *for the top-level project folder* (as above). In addition, you will ahve to change the group of each file and folder in the project folder with the following commands:
 ```
 find /path/to/your/top-level/project/folder -type d -exec chgrp <group name> {} \;
 find /path/to/your/top-level/project/folder -type f -exec chgrp <group name> {} \;
-find /path/to/your/top-level/project/folder -type d -exec chmod g+wx {} \;
+find /path/to/your/top-level/project/folder -type d -exec chmod g+ws {} \;
+find /path/to/your/top-level/project/folder -type d -exec chmod g+x {} \;
 find /path/to/your/top-level/project/folder -type f -exec chmod g+w {} \;
 ```
 where `<group name>` is the file group of your project. (`-type d` and `-type f` will selection directories and files respectively; `g+wx` will give write and execute permission, `g+w` will give only write permissions to the group. You need to "execute" a directory to enter it).
