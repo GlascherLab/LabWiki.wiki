@@ -26,7 +26,7 @@ This will give the group member write permissions in the project folder and any 
 
 **Important**: the gid bit should only be set for directories, not files.
 
-### "I already have a project folder without the setgid bit."
+### "I already have a project folder, but without the setgid bit."
 
 It is possible to do the above mentioned step posthoc, when you already have the project folder with substantial work / analyses / results in it. You still use the `chmod` command from above *for the top-level project folder* (as above). In addition, you will ahve to change the group of each file and folder in the project folder with the following commands:
 ```
