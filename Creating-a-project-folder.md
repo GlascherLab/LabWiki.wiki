@@ -2,7 +2,7 @@ This Wiki page describes how project folders should be created in the Glascher L
 
 ## Creating a project folder
 
-You should create a folder on the dendrite with your user name under `/projects/crunchie` (e.g. /projects/crunchie/glaescher). This folder will hold all the project folder for each of your experiments/studies.
+You should create a folder on the dendrite with your user name (in small caps) under `/projects/crunchie` (e.g. /projects/crunchie/glaescher). This folder will hold all the project folder for each of your experiments/studies.
 
 ### Project-specific groups
 
