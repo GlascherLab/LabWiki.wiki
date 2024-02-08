@@ -6,6 +6,8 @@ A brief conceptual overview of the features of DataLad can be found an [introduc
 
 Adina Wagner, one of the developers of DataLad, gave a workshop in our institute a few years ago. You can find her online course [here](https://psychoinformatics-de.github.io/rdm-course/). The nice thing about this course is the focus on research data and it covers additional topics (e.g. what is a good file name?), but it not as comprehensive as the handbook.
 
+For a quick reference you can refer to this [cheat sheet on DataLad](https://handbook.datalad.org/en/0.17/basics/101-136-cheatsheet.html). Similarly, because DataLad is built on top of Git, most git commands will work as well. See this [Git cheat sheet](https://education.github.com/git-cheat-sheet-education.pdf) for a quick reference.
+
 ## Getting Started
 
 It is probably best practice to make a project folder a DataLad dataset even before you populated the folder with data files. This can be done using the following DataLad command:
