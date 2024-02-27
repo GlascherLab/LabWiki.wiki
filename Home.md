@@ -10,7 +10,7 @@ A new work environment aways has a lot of new organizational issues and procedur
 
 * [First Steps](https://github.com/GlascherLab/LabWiki/wiki/First-Steps)
 * [Setting up the workspace](https://github.com/GlascherLab/LabWiki/wiki/Setting-up-the-workspace)
-+ [Working remotely](https://github.com/GlascherLab/LabWiki/wiki/Working-remotely)
+* [Working remotely](https://github.com/GlascherLab/LabWiki/wiki/Working-remotely)
 
 ## Project organization
 
