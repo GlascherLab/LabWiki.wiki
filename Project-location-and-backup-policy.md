@@ -28,7 +28,7 @@ If all your neural and physiological data are in the same data file (edf/xdf) be
 
 The project folder is the main working folder, where data processing, computational modeling, and statistical analyses are run. The organization of this folder (with DataLad and BIDS) is described in the following sections of this Wiki page. However, the first question to decide is where the project folder should be located. There are 2-3 options:
 1. On your local laptop
-2. On the group server (in our case `dendrite:/projects/crunchie/<your username>/<your project name>``
+2. On the group server (in our case `dendrite:/projects/crunchie/<your username>/<your project name>`
 3. As a project mirror on [GIN](https://gin.g-node.org/) (German Infrastructure for Neuroscience) under the Lab's GIN account (glaescher)
 
 The last option is **mandatory**, because the online cloud storage on GIN should be the master version of your project folder. However, it is not necessary to start mirroring your project right from the start. This can also be done at a later stage.
