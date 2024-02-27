@@ -31,8 +31,6 @@ The project folder is the main working folder, where data processing, computatio
 2. On the group server (in our case `dendrite:/projects/crunchie/<your username>/<your project name>`
 3. As a project mirror on [GIN](https://gin.g-node.org/) (German Infrastructure for Neuroscience) under the Lab's GIN account (glaescher)
 
-The last option is **mandatory**, because the online cloud storage on GIN should be the master version of your project folder. However, it is not necessary to start mirroring your project right from the start. This can also be done at a later stage.
-
 ## Pros and Cons for each location
 
 ### Project folder on a local laptop
@@ -46,10 +44,10 @@ The last option is **mandatory**, because the online cloud storage on GIN should
 
 ### Project folder on the dendrite server
 
-* data is stored in firewalled location
+* data is stored in a firewalled location
 * 1.5 TB of RAM available
 * 32 core CPU, not the fastest anymore, but good for parallelization of jobs
-* can be accessed via VNC, also from home using the pseudo-VPN solution for the lab (see ISN wiki)
+* can be accessed via VNC, also remotely (see [ISN wiki](https://www.nin.uke.uni-hamburg.de/foswiki/bin/view/IT/HowToUseVPN))
 * backups have to be run by the project leader (no automatic backup)
 
 ### Project location on GIN
