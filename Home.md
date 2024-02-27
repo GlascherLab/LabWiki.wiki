@@ -4,6 +4,14 @@ This Wiki provides detailed information about using experimental equipment, runn
 
 Please use the links below to access the different sections in a logical order or the side cars on the right for direct access to individual pages.
 
+## New Lab Members
+
+A new work environment aways has a lot of new organizational issues and procedures in place that you are not aware of yet. This section provides some information on how to get started with your work in the lab. This information provided here is a supplement to the institute's (ISN) wiki found [here](https://www.nin.uke.uni-hamburg.de/foswiki/bin/view/ORG/WelcomeToNewStaffMembers) 
+
+* [First Steps](https://github.com/GlascherLab/LabWiki/wiki/First-Steps)
+* [Setting up the workspace](https://github.com/GlascherLab/LabWiki/wiki/Setting-up-the-workspace)
++ [Working remotely](https://github.com/GlascherLab/LabWiki/wiki/Working-remotely)
+
 ## Project organization
 
 0. [Project location and backup policy](https://github.com/GlascherLab/LabWiki/wiki/Project-location-and-backup-policy)
