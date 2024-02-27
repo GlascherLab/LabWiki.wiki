@@ -1,16 +1,16 @@
 # Useful software package to install
 
-* ++MATLAB++: information on how to run MATLAB on ISN server can be found [here](https://www.nin.uke.uni-hamburg.de/foswiki/bin/view/IT/MatLab) including instruction on how to install MATLAB on a laptop with a university network licence.
-* R / RStudio
-* Python (e.g. through Anaconda)
-* Coding editor of your choice (e.g. PyCharms, Visual Studio Code, Atom)
-* Git / [Datalad](https://www.datalad.org/#install)
-* Reference Manager (e.g. [Mendeley](https://www.mendeley.com), [Zotero](https://www.zotero.org/)). I prefer [Paperpile](https://paperpile.com/) because it integrates well with Google Docs
-* MS Office: ISN will supply you with a license. Please ask Peter Kammer.
-* VNC Client: VNC (Virtual Network Client) is used to work on ISN servers from within the institute and also remotely. A good client for Macs is [RealVNC](https://www.realvnc.com/de/connect/download/viewer/). Setting up a connection to the ISN servers is described below
-* SFTP client for connection to the special "neuronas" server (gateway to the behavioral labs) (see below). A good client for Macs is [Forklift](https://binarynights.com/), which is actually a full-fledged, two-pane file browser
-* Big-IP Edge VPN Client: this client is necessary for accessing the UKE servers (e.g. intranet) remotely. It requires a 2-factor authentication (2FA) via the Fortitoken App on your smartphone. (see below). For installing of this VPN Client, please go to [WISVPN](https://wisvpn.uke.de) and login with your One-time Password (OTPW) via the Fortitoken App. Please use the Firefox Browser (not Chrome) as some of the pages refresh too frequently on Chrome before you can enter to credentials.
-* Cisco AnyConnect Client: necessary for opening an VPN connection to the UHH servers (e.g. RRZ - Regionales Rechenzentrum - the IT Dept of UHH). Requires a "UHH Mitarbeiterkennung" (b******), which can be applied for [here](https://ap.uni-hamburg.de/), but it requires a signature (and email forwarding) by Christian Büchel). This UHH login enables you to use the UHH Cloud and install some of their software packages found [here](https://www.rrz.uni-hamburg.de/services/software.html)
+* **MATLAB**: information on how to run MATLAB on ISN server can be found [here](https://www.nin.uke.uni-hamburg.de/foswiki/bin/view/IT/MatLab) including instruction on how to install MATLAB on a laptop with a university network licence.
+* **R / RStudio**
+* **Python** (e.g. through Anaconda)
+* **Coding editor** of your choice (e.g. PyCharms, Visual Studio Code, Atom)
+* **Git / GitHub / [Datalad]**(https://www.datalad.org/#install)
+* **Reference Manager** (e.g. [Mendeley](https://www.mendeley.com), [Zotero](https://www.zotero.org/)). I prefer [Paperpile](https://paperpile.com/) because it integrates well with Google Docs
+* **MS Office**: ISN will supply you with a license. Please ask Peter Kammer.
+* **VNC Client**: VNC (Virtual Network Client) is used to work on ISN servers from within the institute and also remotely. A good client for Macs is [RealVNC](https://www.realvnc.com/de/connect/download/viewer/). Setting up a connection to the ISN servers is described below
+* **SFTP client** for connection to the special "neuronas" server (gateway to the behavioral labs) (see below). A good client for Macs is [Forklift](https://binarynights.com/), which is actually a full-fledged, two-pane file browser
+* **Big-IP Edge VPN Client**: this client is necessary for accessing the UKE servers (e.g. intranet) remotely. It requires a 2-factor authentication (2FA) via the Fortitoken App on your smartphone. (see below). For installing of this VPN Client, please go to [WISVPN](https://wisvpn.uke.de) and login with your One-time Password (OTPW) via the Fortitoken App. Please use the Firefox Browser (not Chrome) as some of the pages refresh too frequently on Chrome before you can enter to credentials.
+* **Cisco AnyConnect Client**: necessary for opening an VPN connection to the UHH servers (e.g. RRZ - Regionales Rechenzentrum - the IT Dept of UHH). Requires a "UHH Mitarbeiterkennung" (b******), which can be applied for [here](https://ap.uni-hamburg.de/), but it requires a signature (and email forwarding) by Christian Büchel). This UHH login enables you to use the UHH Cloud and install some of their software packages found [here](https://www.rrz.uni-hamburg.de/services/software.html)
 
 
 
