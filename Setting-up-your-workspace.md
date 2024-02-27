@@ -1,6 +1,6 @@
 # Useful software package to install
 
-* MATLAB: information on how to run MATLAB on ISN server can be found [here](https://www.nin.uke.uni-hamburg.de/foswiki/bin/view/IT/MatLab) including instruction on how to install MATLAB on a laptop with a university network licence.
+* ++MATLAB++: information on how to run MATLAB on ISN server can be found [here](https://www.nin.uke.uni-hamburg.de/foswiki/bin/view/IT/MatLab) including instruction on how to install MATLAB on a laptop with a university network licence.
 * R / RStudio
 * Python (e.g. through Anaconda)
 * Coding editor of your choice (e.g. PyCharms, Visual Studio Code, Atom)
