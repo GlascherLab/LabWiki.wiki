@@ -55,8 +55,6 @@ The project folder is the main working folder, where data processing, computatio
 * good for sharing with remote collaborator who also work with the data
 * project needs to be mirrored locally (laptop, server) because there are no computing services on GIN (it's just a storage site)
 
-**IMPORTANT!**
-As mentioned before, the mirror on GIN should be the master version of your project, so you should mirror/backup to GIN on a regular basis. This can be setup and done automatically when working with the DataLad on your project regardless of where the project folder is physically located.
 
 ## Backup policy
 
