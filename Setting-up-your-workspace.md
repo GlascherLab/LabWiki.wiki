@@ -4,7 +4,7 @@
 * **R / RStudio**
 * **Python** (e.g. through Anaconda)
 * **Coding editor** of your choice (e.g. PyCharms, Visual Studio Code, Atom)
-* **Git / GitHub / [Datalad]**(https://www.datalad.org/#install)
+* **Git / GitHub /** [Datalad](https://www.datalad.org/#install)
 * **Reference Manager** (e.g. [Mendeley](https://www.mendeley.com), [Zotero](https://www.zotero.org/)). I prefer [Paperpile](https://paperpile.com/) because it integrates well with Google Docs
 * **MS Office**: ISN will supply you with a license. Please ask Peter Kammer.
 * **VNC Client**: VNC (Virtual Network Client) is used to work on ISN servers from within the institute and also remotely. A good client for Macs is [RealVNC](https://www.realvnc.com/de/connect/download/viewer/). Setting up a connection to the ISN servers is described below
