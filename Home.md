@@ -9,7 +9,7 @@ Please use the links below to access the different sections in a logical order o
 A new work environment aways has a lot of new organizational issues and procedures in place that you are not aware of yet. This section provides some information on how to get started with your work in the lab. This information provided here is a supplement to the institute's (ISN) wiki found [here](https://www.nin.uke.uni-hamburg.de/foswiki/bin/view/ORG/WelcomeToNewStaffMembers) 
 
 * [First Steps](https://github.com/GlascherLab/LabWiki/wiki/First-Steps)
-* [Setting up the workspace](https://github.com/GlascherLab/LabWiki/wiki/Setting-up-the-workspace)
+* [Setting up your workspace](https://github.com/GlascherLab/LabWiki/wiki/Setting-up-your-workspace)
 
 
 ## Project organization
