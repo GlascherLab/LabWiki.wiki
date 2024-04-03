@@ -22,13 +22,13 @@ glaescher@currin: rsync -aA glaescher@dendrite:/projects/crunchie/glaescher /med
 Restoring a backup involves the reverse procedure as creating it.
 1. Connect backup disk to backup workstation and identify mount point
 2. `ssh` to the server where the backup should be restored (e.g. ssh glaescher@dendrite)
-3. `glaescher@dendrite: rsync glaescher@currin:/media/usb0/ /projects/crunchie`
+3. `glaescher@dendrite: rsync glaescher@currin:/media/usb0/glaescher /projects/crunchie`
 4. After completion, unplug your backup disk form the backup workstation in the east printer room
 
 ## Notes
 * For some reason (only known to Peter Kammer, so ask him if you want to know the details), it is advisable to `ssh` to the workstation, which has the backup disk connected first, and then when using `rsync` pull the data from the FROM server toward you (on the TO workstation).
 * Choice of the filesystem on the backup disk is important. Most of them come with an NTFS filesystem preconfigured. Linux can read and write onto that filesystem, but MacOS can only read NTFS (but not write). If you need to write to the backup disk from MacOS you can format the backup disk as extFS (note: this is NOT ext3/ext4 the native files system under Linux), but this will not preserve the ownership and file permissions from Linux (all files will be root:root and rwx which can cause some trouble when restoring the backup. Formatting the disk as APFS (Apple File System) is **NOT** recommended, because you would have to connect your disk to your Mac and run `rsync` on your Mac "over the ISN network". This has caused "broken pipe" error and terminated the `rsync` run.
-* Make sure that the source folder is **NOT** terminated by a `/` when running `rsync`, e.g. `rsync -aA /projects/crunchie/glaescher /media/usb0/`. Only then you will get a `glaescher` folder on the backup disk with all subfolder in it. If you add a file `/`(which is done automatically by TAB expansion under Linux), you will copy the content of /projects/crunchie/glaescher (i.e. all subfolders) to the root folder of the backup disk.
+* **IMPORTANT:** Make sure that the source folder is **NOT** terminated by a `/` when running `rsync`, e.g. `rsync -aA /projects/crunchie/glaescher /media/usb0/`. Only then you will get a `glaescher` folder on the backup disk with all subfolder in it. If you add a file `/`(which is done automatically by TAB expansion under Linux), you will copy the content of /projects/crunchie/glaescher (i.e. all subfolders) to the root folder of the backup disk.
 * On MacOS there is no 'A' option (access control list). Then you can just use the `-a` option (archive).
 * It is possible to use the same backup prodecure without a VNC client (for those Shell/Terminal lovers out there). The `screen` command under Linux will create a user session that continue to run in the background, even if you sign off / terminate your Linux shell. Here is how you would do it
 ```
