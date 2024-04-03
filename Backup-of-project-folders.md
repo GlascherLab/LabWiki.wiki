@@ -2,7 +2,7 @@ The most convenient way to backup a project folder is done with the Linux tool `
 ```
 rsync -aA FROM TO
 ```
-where FROM specifies the projects folder (e.g. glaescher@dendrite:/projects/glaescher) and TO specifies the mount point of the backup disk (e.g. glaescher@currin:/media/usbX), where *currin* is the designated backup workstation located in the printer room in the east wing and `/media/usbX` is the mount point (e.g. `/media/usb0`)
+where FROM specifies the projects folder (e.g. glaescher@dendrite:/projects/crunchie/glaescher) and TO specifies the mount point of the backup disk (e.g. glaescher@currin:/media/usbX), where *currin* is the designated backup workstation located in the printer room in the east wing and `/media/usbX` is the mount point (e.g. `/media/usb0`)
 
 ## Specific procedure
 1. Take you backup disk to the east printer room and plug it into the USB hub connected to the *currin* workstation
