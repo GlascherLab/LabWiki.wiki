@@ -15,7 +15,14 @@ It is probably best practice to make a project folder a DataLad dataset even bef
 cd /path/to/your/project/folder
 datalad create -c text2git --description="Description and location of the project" .
 ```
-The dot (`.`) refers to the current directory (to which you just cd'd and for which oyu have prepared the setgid-bit). Therefore, DataLad will create its files in the this folder. If you replace `.`with a name, then DataLad will create a folder by this name in the current directory and create its files there. 
+The dot (`.`) refers to the current directory (to which you just cd'd and for which you have prepared the setgid-bit). Therefore, DataLad will create its files in the this folder. If you replace `.`with a name, then DataLad will create a folder by this name in the current directory and create its files there. 
+
+If you want to create a Datalad dataset in a folde that already contains files belonging to a project, then use the "-f" option
+```
+cd /path/to/your/project/folder
+datalad create -f -c text2git --description="Description and location of the project" .
+```
+
 
 Please check out [Chapter 1](https://handbook.datalad.org/en/latest/basics/basics-datasets.html) of the DataLad handbook for more details.
 
