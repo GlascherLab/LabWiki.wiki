@@ -26,7 +26,7 @@ datalad create -f -c text2git --description="Description and location of the pro
 
 Please check out [Chapter 1](https://handbook.datalad.org/en/latest/basics/basics-datasets.html) of the DataLad handbook for more details.
 
-## Basic commands
+## Obtaining information about the dataset status
 
 Now you can populate your project folder with data files, code, documentation etc. You can check the status of your dataset with
 ```
@@ -34,7 +34,14 @@ datalad status
 ```
 This will give a git-like status report and list unlogged files and folders.
 
-You can log all new edits to a dataset (e.g. new files, but also changes to existing ones) with
+More detailed information about the last commit (`-n 1`) (including a `diff`-like report) can be retrieved by with
+```
+git log -p -n 1
+```
+
+## Logging changes to a dataset
+
+This is arguably the most frequent operation in Datalad. Once you have complete a task (even small ones), you can log all new edits to a dataset (e.g. new files, but also changes to existing ones) with
 ```
 datalad save -m "commit message"
 ```
