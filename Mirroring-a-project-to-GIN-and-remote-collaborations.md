@@ -77,5 +77,5 @@ datalad update -s gin
 ```
 and merge these changes with
 ``
-datalad update -s gin --how merge`
+datalad update -s gin --how merge
 ```
