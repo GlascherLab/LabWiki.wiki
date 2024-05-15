@@ -6,7 +6,7 @@ DataLad can be configure to work with GIN and push changes in the dataset to the
 
 Here is a visual overview outline of the necessary steps to to host a project on GIN and collaborate with other researchers remotely. More detailed explanations below.
 
-![Overview of emote collaborations using GIN repo](https://someurl/imagelocation/image.png)
+![Overview of emote collaborations using GIN repo](supporting_material/images/datalad_gin_collab.png)
 
 # Prerequisites
 By default GIN repos are private and only the owner and invited collaborators can view the files. If a collaborator needs to download the dataset, s/he will have to register an account on GIN and upload his/her SSH keys (as explained [here](https://handbook.datalad.org/en/latest/basics/101-139-gin.html#prerequisites)).
