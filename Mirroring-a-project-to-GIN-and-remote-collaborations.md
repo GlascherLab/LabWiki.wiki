@@ -76,6 +76,6 @@ If you know that your collaborator had modified the dataset and `push`ed his cha
 datalad update -s gin
 ```
 and merge these changes with
-``
+```
 datalad update -s gin --how merge
 ```
