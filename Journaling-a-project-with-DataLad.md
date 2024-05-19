@@ -70,7 +70,7 @@ date:      mm/dd/yyyy
   code:	   relative/path/to/scripts for this step
   figure:  relative/path/to/figures
   result:  brief 1-2 sentence summary
-  commit:  last "datalad save" commit of this step
+  commit:  8 digit identifier of last "datalad save" commit of this step
 ```
 Entries can be multiple lines, if needed. You can also add more entries to each record, if you think it is useful for docuementing the changes.
 
