@@ -18,7 +18,7 @@ A new work environment aways has a lot of new organizational issues and procedur
 1. [Creating a project folder](https://github.com/GlascherLab/LabWiki/wiki/Creating-a-project-folder)
 2. [Journaling a project with DataLad](https://github.com/GlascherLab/LabWiki/wiki/Journaling-a-project-with-DataLad)
 3. [Organizing folder and files with BIDS](https://github.com/GlascherLab/LabWiki/wiki/Organizing-a-project-folder-with-BIDS)
-4. [Mirroring a project to GIN]()
+4. [Mirroring a project to GIN](https://github.com/GlascherLab/LabWiki/wiki/Mirroring-a-project-to-GIN-and-remote-collaborations)
 5. [Using computational notebooks]()
 6. [Backup of a project](https://github.com/GlascherLab/LabWiki/wiki/Backup-of-project-folders)
 
