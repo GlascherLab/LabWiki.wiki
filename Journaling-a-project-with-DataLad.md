@@ -38,6 +38,14 @@ More detailed information about the last commit (`-n 1`) (including a `diff`-lik
 ```
 git log -p -n 1
 ```
+You can also create a very useful alias in your $HOME/.gitconfig file that will show a nicely formatted oneline version of the git history. These are the lines that need to be added to you .gitconfig file:
+
+```
+[alias]
+        hist = log --oneline --graph --decorate --all
+```
+You can then display the GIT / Datalad history with `git hist`.
+
 
 ## Logging changes to a dataset
 
