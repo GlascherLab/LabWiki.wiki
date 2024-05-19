@@ -61,9 +61,18 @@ You should use `datalad save` *frequently*, whenever you have accomplished a sma
 
 ### CHANGELOG file for documenting larger tasks
 
-Even through the BIDS format does not explicitly call for a CHANGELOG file, I highly recommend starting one. In fact, a CHANGELOG.md file is also recommended by the YODA principles of data management. This can be used keep a log of larger tasks that are implemented in the data set (e.g. a particular preprocessing pipeline, an specific analysis, a certain computational model etc.). The CHANGELOG files should be a plain text files, with entries that are dated and an unformatted text of the changes that have been implemented. Ideally, you would also list DataLad identifiers (to be retrieved with `datalad status`) that are associated with the changes implemented in a particular entry.
+Even through the BIDS format does not explicitly call for a CHANGELOG file, I highly recommend starting one. In fact, a CHANGELOG file is also recommended by the [YODA principles](https://handbook.datalad.org/en/latest/basics/101-127-yoda.html) of data management. This can be used keep a log of larger tasks that are implemented in the data set (e.g. a particular preprocessing pipeline, an specific analysis, a certain computational model etc.). The CHANGELOG files should be a plain text files, with entries like this:
 
-More information, even about the more basic functionality of DataLad, can be found the handbook.
+```
+date:      mm/dd/yyyy
+  title:   which data processing or analysis step
+  author:  who did this step
+  code:	   relative/path/to/scripts for this step
+  figure:  relative/path/to/figures
+  result:  brief 1-2 sentence summary
+  commit:  last "datalad save" commit of this step
+```
+Entries can be multiple lines, if needed. You can also add more entries to each record, if you think it is useful for docuementing the changes.
 
 ## Creating subdataset
 
