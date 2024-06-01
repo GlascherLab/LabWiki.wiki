@@ -38,11 +38,12 @@ More detailed information about the last commit (`-n 1`) (including a `diff`-lik
 ```
 git log -p -n 1
 ```
-You can also create a very useful alias in your $HOME/.gitconfig file that will show a nicely formatted oneline version of the git history. These are the lines that need to be added to your .gitconfig file:
+You can also create a couple of very useful alias in your $HOME/.gitconfig file that will show a nicely formatted oneline version of the git history. The "hist" alias display the entire histors, the "newest" alias shows only the last entry. These are the lines that need to be added to your .gitconfig file:
 
 ```
 [alias]
         hist = log --oneline --graph --decorate --all
+        newest = log --oneline -n 1
 ```
 You can then display the GIT / Datalad history with `git hist`.
 
@@ -59,18 +60,27 @@ The Handbook has [some recommendation](https://handbook.datalad.org/en/latest/ba
 
 You should use `datalad save` *frequently*, whenever you have accomplished a small task. This will create a detailed record of all the things you have done with your data set.
 
-### CHANGELOG file for documenting larger tasks
+### CHANGELOG.json file for documenting larger tasks
 
-Even through the BIDS format does not explicitly call for a CHANGELOG file, I highly recommend starting one. In fact, a CHANGELOG file is also recommended by the [YODA principles](https://handbook.datalad.org/en/latest/basics/101-127-yoda.html) of data management. This can be used keep a log of larger tasks that are implemented in the data set (e.g. a particular preprocessing pipeline, an specific analysis, a certain computational model etc.). The CHANGELOG files should be a plain text files, with entries like this:
+Even through the BIDS format does not explicitly call for a CHANGELOG file, I highly recommend starting one. In fact, a CHANGELOG file is also recommended by the [YODA principles](https://handbook.datalad.org/en/latest/basics/101-127-yoda.html) of data management. This can be used keep a log of larger tasks that are implemented in the data set (e.g. a particular preprocessing pipeline, an specific analysis, a certain computational model etc.). The CHANGELOG file should be a JSON file (consistent with the rest of the BIDS metadata), with entries like this:
 
 ```
-date:      mm/dd/yyyy
-  title:   which data processing or analysis step
-  author:  who did this step
-  code:	   relative/path/to/scripts for this step
-  figure:  relative/path/to/figures
-  result:  brief 1-2 sentence summary
-  commit:  8 digit identifier of last "datalad save" commit of this step
+{
+    "title" : "CHANGELOG for matchpennies",
+    [
+        {
+            "date" : "MM-DD-YYYY",V
+            "task" : "type of name (e.g. preprocessing, modeling, statistical analysis etc.)",
+            "name" : "specific name of this task",
+            "author" : "name of person conducting this task",
+            "code" : "relative path to script(s) for executing this task",
+            "figure" : "relative path to figure(s) resulting from this task",
+            "output" : "relative path to other output files resulting from this task",
+            "result" : "brief description of results of this task",
+            "commit" : "first 8 digits of commit ID of last 'datalad save' before adding this entry, use 'git log --oneline -n 1'"
+        }
+    ]
+}
 ```
 Entries can be multiple lines, if needed. You can also add more entries to each record, if you think it is useful for docuementing the changes.
 
