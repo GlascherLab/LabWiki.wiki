@@ -11,6 +11,9 @@ A new work environment aways has a lot of new organizational issues and procedur
 * [First Steps](https://github.com/GlascherLab/LabWiki/wiki/First-Steps)
 * [Setting up your workspace](https://github.com/GlascherLab/LabWiki/wiki/Setting-up-your-workspace)
 
+## Participant Recruitment
+
+* [General procedure and tips](https://github.com/GlascherLab/LabWiki/wiki/Participant-Recruitment)
 
 ## Project organization
 
