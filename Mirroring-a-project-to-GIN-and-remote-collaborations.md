@@ -34,6 +34,8 @@ datalad push --to gin
 ```
 You can continue working with the master version of the project on your local computer, logging all changes with `datalad save ...` and using the same `push` command to update the GIN repo.
 
+Note that when a collaborator makes some changes to his local copy and pushes them to origin (the gin server) (see below), then you (as the dataset owner) first need to merge his changes into your local dataset with `datalad update -s gin --how merge`(see also below), before you can push you new changes to GIN with the command above.
+
 # Downloading a project from GIN (as a collaborator)
 As collaborator you have to first install Datalad (e.g. using [Homebrew](https://docs.brew.sh/Installation) on a Mac with the command `brew install datalad`). This will install Datalad and several dependent packages. Then, you need to register an account with GIN and upload your SSH Keys (see [here](https://handbook.datalad.org/en/latest/basics/101-139-gin.html#prerequisites).
 
