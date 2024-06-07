@@ -69,11 +69,11 @@ Even through the BIDS format does not explicitly call for a CHANGELOG file, I hi
     "title" : "CHANGELOG for matchpennies",
     [
         {
-            "date" : "MM-DD-YYYY",
-            "task" : "type of name (e.g. preprocessing, modeling, statistical analysis etc.)",
-            "name" : "specific name of this task",
+            "date"   : "MM-DD-YYYY",
+            "task"   : "type of name (e.g. preprocessing, modeling, statistical analysis etc.)",
+            "name"   : "specific name of this task",
             "author" : "name of person conducting this task",
-            "code" : "relative path to script(s) for executing this task" (use string array ["str1", "str2", ...] for multiple scripts),
+            "code"   : "relative path to script(s) for executing this task" (use string array ["str1", "str2", ...] for multiple scripts),
             "figure" : "relative path to figure(s) resulting from this task",
             "output" : "relative path to other output files resulting from this task",
             "result" : "brief description of results of this task",
