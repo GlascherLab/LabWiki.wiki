@@ -62,7 +62,7 @@ You should use `datalad save` *frequently*, whenever you have accomplished a sma
 
 ### CHANGELOG.json file for documenting larger tasks
 
-Even through the BIDS format does not explicitly call for a CHANGELOG file, I highly recommend starting one. In fact, a CHANGELOG file is also recommended by the [YODA principles](https://handbook.datalad.org/en/latest/basics/101-127-yoda.html) of data management. This can be used keep a log of larger tasks that are implemented in the data set (e.g. a particular preprocessing pipeline, an specific analysis, a certain computational model etc.). The CHANGELOG file should be a JSON file (consistent with the rest of the BIDS metadata), with entries like this:
+Even through the BIDS format does not explicitly call for a CHANGELOG file, I highly recommend starting one to document the provenance of files in the dataset (i.e. how files were created). In fact, a CHANGELOG file is also recommended by the [YODA principles](https://handbook.datalad.org/en/latest/basics/101-127-yoda.html) of data management. This can be used keep a log of larger tasks that are implemented in the data set (e.g. a particular preprocessing pipeline, an specific analysis, a certain computational model etc.). The CHANGELOG file should be a JSON file (consistent with the rest of the BIDS metadata), with entries like this:
 
 ```
 {
@@ -76,7 +76,7 @@ Even through the BIDS format does not explicitly call for a CHANGELOG file, I hi
             "code"   : "relative path to script(s) for executing this task" (use string array ["str1", "str2", ...] for multiple scripts),
             "figure" : "relative path to figure(s) resulting from this task",
             "output" : "relative path to other output files resulting from this task",
-            "result" : "brief description of results of this task",
+            "result" : "brief description of results of this task (use \ to continue on the next line)",
             "commit" : "first 8 digits of commit ID of last 'datalad save' before adding this entry, use 'git log --oneline -n 1'"
         }
     ]
