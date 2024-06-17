@@ -6,7 +6,7 @@ Fro recruiting participant, the Lab recruitment smartphone (black Samsung A32) m
 
 For posting an experiment to Stellenwerk, go to [their website](https://www.stellenwerk.de), click on Jobbörse / Job anbieten, then login in or register an account. Post the job ad as nicht-gewerbliche Anzeigen / Uni interne Stellenangaben. As contact phone list the phone of the recruiting smartphone
 
-It is helpful to write the add a bit cheerful and positive ([here](https://docs.google.com/document/d/1Hsr6HnSUcDBS1SVfTDYMDS6621JVayDmyu8GoIdVUwg/edit) is an example). IMPORTANT: When participants respond to the job add via email, they have to include a sentence giving permission to be contacted via phone or email. Unfortunately, contacting participant via messaging apps (WhatsApp, Signal, Messenger, etc.) is not allowed.
+It is helpful to write them a bit cheerful and positive ([here](https://docs.google.com/document/d/1Hsr6HnSUcDBS1SVfTDYMDS6621JVayDmyu8GoIdVUwg/edit) is an example). IMPORTANT: When participants respond to the job add via email, they have to include a sentence giving permission to be contacted via phone or email. Unfortunately, contacting participant via messaging apps (WhatsApp, Signal, Messenger, etc.) is not allowed.
 
 ### Recruiting for fMRI
 When you are recruiting for fMRI, it is advisable to send the [MR questionnaires](https://www.nin.uke.uni-hamburg.de/foswiki/bin/view/ORG/WebHome#MRI_47_NIN_information_and_forms) 
