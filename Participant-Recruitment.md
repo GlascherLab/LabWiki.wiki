@@ -8,7 +8,9 @@ For posting an experiment to Stellenwerk, go to [their website](https://www.stel
 
 It is helpful to write them a bit cheerful and positive ([here](https://docs.google.com/document/d/1Hsr6HnSUcDBS1SVfTDYMDS6621JVayDmyu8GoIdVUwg/edit) is an example). IMPORTANT: When participants respond to the job add via email, they have to include a sentence giving permission to be contacted via phone or email. Unfortunately, contacting participant via messaging apps (WhatsApp, Signal, Messenger, etc.) is not allowed.
 
+
 ### Recruiting for fMRI
+
 When you are recruiting for fMRI, it is advisable to send the [MR questionnaires](https://www.nin.uke.uni-hamburg.de/foswiki/bin/view/ORG/WebHome#MRI_47_NIN_information_and_forms) 
 
 * Aufklärung MR-Untersuchung
