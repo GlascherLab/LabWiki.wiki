@@ -24,4 +24,4 @@ to the participants before they arrive for their appointment. Ask them to fill o
 
 #### Appointment with MR physicians
 
-Every MRI participant has be seen by an MR physician, who will discuss the participant's response to the "Fragebogen MR-Untersuchung" with them and approve the MR measurement. These appointments take place on Zoom and should be scheduled by writing an email to mr-aerzte@uke.de. The Fragebogen that the participant has filled out should be uploaded to this [UKE box](https://box.uke.de/s/Pym0STRe1tFmfUp).
+Every MRI participant has be seen by an MR physician, who will discuss the participant's response to the "Fragebogen MR-Untersuchung" with them and approve the MR measurement. These appointments take place on Zoom and should be scheduled by writing them an [email](fbiphy@mailman.rrz.uni-hamburg.de). The Fragebogen that the participant has filled out should be uploaded to this [UKE box](https://box.uke.de/s/Pym0STRe1tFmfUp).
