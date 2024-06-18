@@ -9,7 +9,7 @@ For posting an experiment to Stellenwerk, go to [their website](https://www.stel
 It is helpful to write them a bit cheerful and positive ([here](https://docs.google.com/document/d/1Hsr6HnSUcDBS1SVfTDYMDS6621JVayDmyu8GoIdVUwg/edit) is an example). IMPORTANT: When participants respond to the job add via email, they have to include a sentence giving permission to be contacted via phone or email. Unfortunately, contacting participant via messaging apps (WhatsApp, Signal, Messenger, etc.) is not allowed.
 
 
-### Recruiting for fMRI
+### Recruiting for fMRI studies
 
 When you are recruiting for fMRI, it is advisable to send the [MR questionnaires](https://www.nin.uke.uni-hamburg.de/foswiki/bin/view/ORG/WebHome#MRI_47_NIN_information_and_forms) 
 
@@ -26,4 +26,14 @@ to the participants before they arrive for their appointment. Ask them to fill o
 
 #### Appointment with MR physicians
 
-Every MRI participant has be seen by an MR physician, who will discuss the participant's response to the "Fragebogen MR-Untersuchung" with them and approve the MR measurement. These appointments take place on Zoom and should be scheduled by writing them an [email](mailto:fbiphy@mailman.rrz.uni-hamburg.de). The Fragebogen that the participant has filled out should be uploaded to this [UKE box](https://box.uke.de/s/Pym0STRe1tFmfUp).
+Every MRI participant has be seen by an MR physician, who will discuss the participant's response to the "Fragebogen MR-Untersuchung" with them and approve the MR measurement. These appointments take place on Zoom and should be scheduled by writing them an [email](mailto:fbiphy@mailman.rrz.uni-hamburg.de). The Fragebogen that the participant has filled out should be uploaded to this [UKE box](https://box.uke.de/s/Pym0STRe1tFmfUp). +This needs to be completed+
+
+### Recruiting for EEG studies
+
+EEG studies do NOT require approval by the MR physicians. Participants should receive the
+
+* general information about EEG studies ([here](https://www.pb.uni-hamburg.de/ueber-die-fakultaet/institutsgremien/lokale-ethikkommission/-download-lek/09-vorlage-w-eeg-teilnehmerinfo-lek-sep-2020.docx) is a template of UHH Psychology)
+* the study-specific information (Allgemeine Aufklärung)
+* informed consent form (Einwilligungserklärung).
+
++This needs to be completed+
