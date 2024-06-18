@@ -1,11 +1,11 @@
-# Attaching photodiode to screen
+## Attaching photodiode to screen
 
 
-# Necessary changes in experimental presentation
+## Necessary changes in experimental presentation
 
 
-# Initializing photodiode with LSL
+## Initializing photodiode with LSL
 
 
-# Preprocessing photodiode signal
+## Preprocessing photodiode signal
 
