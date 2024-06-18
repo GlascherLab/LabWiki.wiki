@@ -26,6 +26,7 @@ A new work environment aways has a lot of new organizational issues and procedur
 6. [Backup of a project](https://github.com/GlascherLab/LabWiki/wiki/Backup-of-project-folders)
 
 ## EEG
+
 1. Hyperscanning Setup
 2. EEG Preprocessing
 3. ERPs
