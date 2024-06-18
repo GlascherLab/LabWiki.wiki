@@ -13,9 +13,13 @@ A new work environment aways has a lot of new organizational issues and procedur
 
 ## Participant Recruitment
 
+Over the years, we have developed some procedures for recruiting study participants for behavioral, EEG, and fMRI studies. The recommendations partially overlap with the general rules for ISN.
+
 * [General procedure and tips](https://github.com/GlascherLab/LabWiki/wiki/Participant-Recruitment)
 
 ## Project organization
+
+A big part of a research projects pertains to preprocessing and analyzing data. In order to make this efficient and to also document the workflow of a project (i.e. the provenance), you can find some recommendations and tips below.
 
 0. [Project location and backup policy](https://github.com/GlascherLab/LabWiki/wiki/Project-location-and-backup-policy)
 1. [Creating a project folder](https://github.com/GlascherLab/LabWiki/wiki/Creating-a-project-folder)
@@ -27,14 +31,22 @@ A new work environment aways has a lot of new organizational issues and procedur
 
 ## EEG
 
-1. Hyperscanning Setup
-2. EEG Preprocessing
-3. ERPs
-4. Time-Frequency analyses
-5. model-based EEG analyses
-6. Hyperscanning analyses
+### Preparing and measuring EEG
+1. EEG hardware and setup
+2. Preparing an EEG measurement
+3. Post-experimental procedures
 
-## Running online experiments
+### Analyzing EEG data
+1. EEG Preprocessing
+2. ERPs
+3. Time-Frequency analyses
+4. model-based EEG analyses
+5. Hyperscanning analyses
+
+## Running online behavioral experiments
+
+Gathering online behavioral data requires the following 3 steps:
+
 1. Coding interactive experiments using oTree / HTML / Javascript
 2. Using Prolific for recruitment/payment of online participants
 3. Hosting the experiment on Heroku and creating a database for the experimental data
@@ -43,3 +55,15 @@ A new work environment aways has a lot of new organizational issues and procedur
 1. Setting up the Pupil Lab eye-trackers
 2. screen-based tracking
 3. social interactive eye-tracking
+
+## Computational Modeling
+
+A very accessible and rather concise description of the workflow of a cognitive modeling study can be found in the [Wilson & Collins 10 rules paper](https://elifesciences.org/articles/49547). Below you find some specific information about the different steps and some hints and solutions to common problems.
+
+### Model estimation
+
+### Model comparison / Model selection
+
+### Parameter and model recovery
+
+### Posterior predictive check
