@@ -60,10 +60,7 @@ Gathering online behavioral data requires the following 3 steps:
 
 A very accessible and rather concise description of the workflow of a cognitive modeling study can be found in the [Wilson & Collins 10 rules paper](https://elifesciences.org/articles/49547). Below you find some specific information about the different steps and some hints and solutions to common problems.
 
-### Model estimation
-
-### Model comparison / Model selection
-
-### Parameter and model recovery
-
-### Posterior predictive check
+1. Model estimation
+2. Model comparison / Model selection
+3. Parameter and model recovery
+4. Posterior predictive check
