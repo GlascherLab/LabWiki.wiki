@@ -8,7 +8,7 @@ Jupyter notebooks (from Julia, Python, R) are probably the most established comp
 
 The installation procedure is quite simple in a Python environment and described in the [project's](https://github.com/mathworks/jupyter-matlab-proxy) README file. However, there are a few suggestions and tips that will ease the installation process.
 
-1. MATLAB has to be installed and the folder containing the executable binary has to found on the system path. On MacOS, MATLAB is installed in the `/Applications` folder and the binary is located in the <MATLABROOT>/bin folder (e.g. ´/Applications/MATLAB_R2024a.app/bin`). To include it on the system path, you need to edit your shell startup configuration (e.g. $HOME/.bashrc) and include the following line:
+1. MATLAB has to be installed and the folder containing the executable binary has to found on the system path. On MacOS, MATLAB is installed in the `/Applications` folder and the binary is located in the <MATLABROOT>/bin folder (e.g. `/Applications/MATLAB_R2024a.app/bin`). To include it on the system path, you need to edit your shell startup configuration (e.g. $HOME/.bashrc) and include the following line:
 ```
 export PATH="$PATH:/Applications/MATLAB_R2024a.app/bin"
 ```
