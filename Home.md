@@ -26,7 +26,7 @@ A big part of a research projects pertains to preprocessing and analyzing data. 
 2. [Journaling a project with DataLad](https://github.com/GlascherLab/LabWiki/wiki/Journaling-a-project-with-DataLad)
 3. [Organizing folder and files with BIDS](https://github.com/GlascherLab/LabWiki/wiki/Organizing-a-project-folder-with-BIDS)
 4. [Mirroring a project to GIN](https://github.com/GlascherLab/LabWiki/wiki/Mirroring-a-project-to-GIN-and-remote-collaborations)
-5. [Using computational notebooks]()
+5. [Using computational notebooks](https://github.com/GlascherLab/LabWiki/wiki/Using-computational-notebooks)
 6. [Backup of a project](https://github.com/GlascherLab/LabWiki/wiki/Backup-of-project-folders)
 
 ## EEG
