@@ -22,7 +22,8 @@ sub-01
 ├── anat                               anatomical image (structural T1)
 ├── beh                                behavioral data
 ├── eeg                                EEG data
-├── et                                 eye-tracking data (non-standard name)
+├── eye                                eye-tracking data (non-standard name)
+├── loc                                electrode location coordinates (non-standard name)
 ├── fmap                               field map (phase/magn images)
 └── func                               functional MRI data (EPI)
 ``` 
@@ -51,7 +52,7 @@ derivatives/
 ```
 The `code` folder contains general scripts at the top level and subfolders for specific scripts for each part of the `derivatives`.
 ```
-code                    general purpose scripts
+code                    general scripts (e.g. in R or Matlab), further subfolders corresponding to subfolder in derivatives
 ├── R                   e.g. all scripts in R
 ├── first_level         scripts for 1st level analyses (e.g. SPM batches)
 ├── preproc             scripts for preprocessing (different pipelines in different folders)
@@ -100,4 +101,4 @@ Here is a list of some of the required BIDS metadata files. Most of these are lo
 
 More information and template JSON files can be found in the BIDS documentation.
 
-For an example of these files, please consult the files in the `matchpennies` project (fMRI) and `tiger` project (EEG hyperscanning). They are both on dendrite in `/projects/crunchie/glaescher`. The `matchpennies` BIDS project is almost complete (including the README.MD file), the `tiger` project is still in progress (especially the metadata files)
+For an example of these files, please consult the files in the `matchpennies` project (fMRI) and `tiger` project (EEG hyperscanning). They are both on dendrite in `/projects/crunchie/glaescher`. The `matchpennies` BIDS project is almost complete (including the README.md file), the `tiger` project is still in progress (especially the metadata files)
