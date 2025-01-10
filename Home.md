@@ -65,6 +65,8 @@ Gathering online behavioral data requires the following 3 steps:
 2. screen-based tracking
 3. social interactive eye-tracking
 
+## Dyadic Interaction Platform (DIP)
+
 ## Computational Modeling
 
 A very accessible and rather concise description of the workflow of a cognitive modeling study can be found in the [Wilson & Collins 10 rules paper](https://elifesciences.org/articles/49547). Below you find some specific information about the different steps and some hints and solutions to common problems.
