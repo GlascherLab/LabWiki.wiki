@@ -46,6 +46,10 @@ A big part of a research projects pertains to preprocessing and analyzing data. 
 
 ## Running online behavioral experiments
 
+### Single-player experiments
+
+### Multi-player experiments
+
 Gathering online behavioral data requires the following 3 steps:
 
 1. Coding interactive experiments using oTree / HTML / Javascript
