@@ -34,7 +34,8 @@ A big part of a research projects pertains to preprocessing and analyzing data. 
 ### Preparing and measuring EEG
 1. EEG hardware and setup
 2. Preparing an EEG measurement
-3. Post-experimental procedures
+3. Running an experiment / Lab Streaming layer
+4. Post-experimental procedures
 
 ### Analyzing EEG data
 1. EEG Preprocessing
