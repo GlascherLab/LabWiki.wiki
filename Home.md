@@ -53,8 +53,12 @@ A big part of a research projects pertains to preprocessing and analyzing data. 
 Gathering online behavioral data requires the following 3 steps:
 
 1. Coding interactive experiments using oTree / HTML / Javascript
-2. Using Prolific for recruitment/payment of online participants
-3. Hosting the experiment on Heroku and creating a database for the experimental data
+
+### Infrastructure for hosting experiments and subject recruitment
+
+1. Using Prolific for recruitment/payment of online participants
+2. Hosting the experiment on Heroku and creating a database for the experimental data
+3. hosting an experiment on Pavlovia
 
 ## Eye-Tracking
 1. Setting up the Pupil Lab eye-trackers
