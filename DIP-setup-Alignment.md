@@ -6,7 +6,9 @@ Achieving optimal projector alignment is crucial for ensuring that the projected
 * Software (Digital) Alignment: Utilizes the projector’s firmware capabilities to fine-tune the image via point correction.
 ________________________________________
 **Hardware (Mechanical) Alignment**
+
 Key Components and Degrees of Freedom
+
 * Adjustment Parameters: The projector mount provides adjustments in pitch, yaw, and roll, as well as vertical height, horizontal offset, and the distance from the screen. Focus adjustments are also critical.
 * Procedure:
 1. Begin by manually setting the projector close to the desired position.
