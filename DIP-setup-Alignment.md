@@ -1,21 +1,21 @@
 
 **Projector Alignment Overview**
 Achieving optimal projector alignment is crucial for ensuring that the projected images not only display clearly but also match the physical touch surface for accurate user interaction. The alignment process is divided into two main parts:
-•	Hardware (Mechanical) Alignment: Involves physically adjusting the projector’s position and orientation.
-•	Software (Digital) Alignment: Utilizes the projector’s firmware capabilities to fine-tune the image via point correction.
+* Hardware (Mechanical) Alignment: Involves physically adjusting the projector’s position and orientation.
+* Software (Digital) Alignment: Utilizes the projector’s firmware capabilities to fine-tune the image via point correction.
 ________________________________________
 **Hardware (Mechanical) Alignment**
 Key Components and Degrees of Freedom
-•	Adjustment Parameters: The projector mount provides adjustments in pitch, yaw, and roll, as well as vertical height, horizontal offset, and the distance from the screen. Focus adjustments are also critical.
-•	Procedure:
-o	Begin by manually setting the projector close to the desired position.
-o	Use the mounting screws to adjust the three angles (pitch, yaw, and roll).
-o	Adjust the projector’s height and horizontal offset to match the screen’s boundaries.
-o	Use a level to ensure the bottom line and the side edges of the image are straight.
+* Adjustment Parameters: The projector mount provides adjustments in pitch, yaw, and roll, as well as vertical height, horizontal offset, and the distance from the screen. Focus adjustments are also critical.
+* Procedure:
+1. Begin by manually setting the projector close to the desired position.
+2. Use the mounting screws to adjust the three angles (pitch, yaw, and roll).
+3. Adjust the projector’s height and horizontal offset to match the screen’s boundaries.
+4. Use a level to ensure the bottom line and the side edges of the image are straight.
 Considerations
-•	Interdependency: Note that these adjustments are correlated; changing one parameter (like pitch) may affect the overall image placement.
-•	Settling Time: After mechanical adjustments, allow about one day for the system to settle. Recheck alignment the next day and fine-tune if necessary.
-•	Limitations: Although manual adjustments are sometimes required, over-reliance on mechanical alignment can be time-consuming and less precise. In many cases, the subsequent digital alignment compensates for minor mechanical misalignments.
+* Interdependency: Note that these adjustments are correlated; changing one parameter (like pitch) may affect the overall image placement.
+* Settling Time: After mechanical adjustments, allow about one day for the system to settle. Recheck alignment the next day and fine-tune if necessary.
+* Limitations: Although manual adjustments are sometimes required, over-reliance on mechanical alignment can be time-consuming and less precise. In many cases, the subsequent digital alignment compensates for minor mechanical misalignments.
 ________________________________________
 **Software (Digital) Alignment**
 Point Correction Using Projector Firmware
