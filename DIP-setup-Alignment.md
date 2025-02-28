@@ -1,5 +1,6 @@
 
 **Projector Alignment Overview**
+
 Achieving optimal projector alignment is crucial for ensuring that the projected images not only display clearly but also match the physical touch surface for accurate user interaction. The alignment process is divided into two main parts:
 * Hardware (Mechanical) Alignment: Involves physically adjusting the projector’s position and orientation.
 * Software (Digital) Alignment: Utilizes the projector’s firmware capabilities to fine-tune the image via point correction.
