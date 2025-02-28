@@ -67,7 +67,7 @@ Gathering online behavioral data requires the following 3 steps:
 
 ## Dyadic Interaction Platform (DIP)
 
-DIP (Dyadic Interactive Platform) is an integrated system designed for interactive experiments. The system—often referred to as DIPc—combines multiple hardware components such as ultra-short throw projectors, interactive touch panels, cameras, and head-mounted eye trackers with custom software tools. This setup is particularly optimized for research and educational experiments, especially those involving child–child and adult–child social interactions. It is also used for animal monkey-to-monkey or human-monkey experiments. The DIP environment leverages both specialized hardware and software (including frameworks like Psychopy) to deliver synchronized, high-quality projections and interactive experiences.
+DIP is an integrated system designed for interactive experiments. The system—often referred to as DIPc—combines multiple hardware components such as ultra-short throw projectors, interactive touch panels, cameras, and head-mounted eye trackers with custom software tools. This setup is particularly optimized for research and educational experiments, especially those involving child–child and adult–child social interactions. It is also used for animal monkey-to-monkey or human-monkey experiments. The DIP environment leverages both specialized hardware and software (including frameworks like Psychopy) to deliver synchronized, high-quality projections and interactive experiences.
 
 [DIP projector alignment](https://github.com/GlascherLab/LabWiki/wiki/DIP-setup-Alignment)
 
