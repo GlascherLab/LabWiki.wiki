@@ -24,15 +24,13 @@ ________________________________________
 
 Point Correction Using Projector Firmware
 
-* Alignment Target: Begin by projecting an alignment target onto the screen. This target will be used as a reference for the point correction.
-* Point Correction Grid:
-Use the built-in “Point Correction” feature available in the projector’s firmware.
-A 9×9 grid is recommended to cover the entire projection area.
-* Process:
-1. First, reset any previous corrections on both projectors.
-2. Align one projector’s output as the master reference.
-3. Adjust the correction grid until the projected points align perfectly with the physical screen edges and any reference marks on the touch panel.
-4. Once one projector is aligned, adjust the second projector so that its image overlaps seamlessly with the first.
+* You can project an aligment target onto the screens or simply use the point correction's own display. You find an aligment target on the right lab PC under diptools>projector>alignment>projector_align.py . Run it via VSC (for that, set the file's path as the directory (cd path), activate the dip-compatible shell (conda activate dipc), run file (python projector_align.py). Alternatively, the point correction grid works just fine. 
+* In the menu of both DIP projectors, open the point correction feature (Installation>Geometry correction>Point correction. That the menu is not perfectly aligned with the DIP screen area is normal.).
+* First, reset any previous corrections on both projectors.
+* Then, align one projector’s output to the other as the master reference. Choose a grid size and move single points so that the screens align with each other (select a point via OK and confirm its final position via ESC on the remote or on the buttons of the projector). 
+* Adjust the correction grid until the projected points align perfectly with the physical screen edges and any reference marks on the touch panel.
+* A 9×9 grid is recommended to cover the entire projection area. Practically, it works well to start with a wide grid and move to finer grids gradually. 
+* Once one projector is aligned, adjust the second projector so that its image overlaps seamlessly with the first.
 
 **Troubleshooting Tips**
 
